@@ -26,3 +26,11 @@ Chỉ thêm mục mới ở cuối. Mỗi mục: ngày, việc đã làm, kết 
 - Lệnh push từ phiên Utroll không chạy được: máy chưa lưu đăng nhập GitHub và phiên này không mở được cửa sổ đăng nhập. Chủ dự án cần tự chạy `git push -u origin main` một lần trong terminal để đăng nhập; các lần sau Utroll push được.
 - Còn dở: lần push đầu tiên; build Windows; commit các thay đổi tài liệu trong repo game; dòng trạng thái lệch ở GDD Grooming v0.2.
 - Cập nhật cùng ngày: lần push đầu tiên đã xong. Utroll chạy lệnh trong Terminal của chủ dự án, chủ dự án cấp quyền trên trình duyệt, GitHub nhận `main` tới commit `bf77240`. Máy đã lưu đăng nhập GitHub.
+
+## 04/12/2026 · Bắt đầu CW-10 Camera Director, build Windows gốc
+
+- Chủ dự án bảo bắt đầu việc kế tiếp theo bàn giao và build một bản Windows khi xong. Việc kế tiếp theo `PROJECT-STATE.md` và roadmap là CW-10 Camera Director; thiết kế camera chưa có bản duyệt.
+- Tạo git worktree `D:\TrungNN\Cozy Wash\Cozy Wash - Build` (detached tại `519cd06`) vì Unity Editor của chủ dự án đang mở checkout chính. Build Win64 tại đó bằng `Tools/Windows/Build.ps1`: thành công sau 41 giây. Chạy thử `CozyPetWash.exe --oink-demo` 12 giây: cửa sổ mở, phản hồi, `Player.log` không có lỗi. Chưa chơi hết ca trên bản này.
+- Designer (mã `CW-10-D01`, opus, effort high) viết `Docs/Camera-v0.1/GDD-Camera-Director-v0.1-DRAFT.md` và `Phe-duyet-v0.1.md` trong checkout chính, chưa commit. Utroll đã đọc cả hai tệp và đối chiếu ba điểm với mã: pitch kẹp ±82°, dấu gợi ý sau 2,5 s, hai nút ◀ ▶ ở `SalonHudOinkTools.cs:45-46`. Tốc độ xoay 105°/s chưa đối chiếu.
+- Designer ghi nhận các chỗ vênh trong tài liệu: story CW-10 link tới `PROGRESS.md` và `AGENTS.md` không có ở gốc repo; `08_UI_UX.md` mô tả camera phối cảnh và tô sáng dụng cụ đúng, trái với salon hiện tại (camera trực giao) và v0.2 đã duyệt.
+- Còn dở: chủ dự án duyệt 9 quyết định CW-10; sau đó commit tài liệu vào một nhánh riêng, giao Builder làm ở worktree, rồi build bản Windows có CW-10.

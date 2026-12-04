@@ -27,7 +27,17 @@ Cozy Pet Wash. Chủ mang thú đến gửi ở trại. Người chơi nghe yêu
 - Catalog có 11 ca, 66 bước. Các loài khác vẫn dùng luồng cũ.
 - Farm Boarding v1.2 đã duyệt: lobby tiếng Anh 4 khu, idle tính cả thời gian offline.
 - FlowChecks đã chạy lại trên máy này ngày 04/12/2026: `PASS combinations=1334 levels=11 tasks=66`.
-- Build Win64 từ Git thành công theo tài liệu bàn giao. Trên máy này chưa build lại, vì Unity Editor của chủ dự án đang mở chính project này.
+- Build Win64 đã chạy lại trên máy này ngày 04/12/2026 từ commit `519cd06`: thành công, game mở được, log không lỗi. Bản chơi ở `D:\TrungNN\Cozy Wash\Cozy Wash - Build\Builds\Windows\Choi-ca-Un.cmd`.
+
+## Hai checkout trên máy này
+
+- `Cozy Wash - Project`: checkout chính, chủ dự án thường mở bằng Unity Editor. Không build bằng script ở đây khi Editor đang mở.
+- `Cozy Wash - Build`: git worktree của cùng repo, dùng để build và để Builder làm việc mà không làm Editor của chủ dự án biên dịch lại. Build tại đây mất khoảng 40 giây.
+
+## Việc đang làm: CW-10 Camera Director
+
+- Designer đã viết đề xuất ngày 04/12/2026: `Docs/Camera-v0.1/GDD-Camera-Director-v0.1-DRAFT.md` và `Phe-duyet-v0.1.md` (9 quyết định, trạng thái "Đề xuất — chưa duyệt"). Phạm vi: chỉ ca Ủn.
+- Chờ chủ dự án duyệt. Chưa giao Builder, chưa sửa code.
 
 ## Đang chờ, chưa được duyệt
 
