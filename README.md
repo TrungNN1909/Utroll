@@ -53,7 +53,9 @@ Bộ não là một repo Git riêng, độc lập với repo của các project.
 
 - Commit sau mỗi lần ghi nhật ký hoặc bài học.
 - Chỉ push khi chủ dự án yêu cầu.
-- `Bộ nhớ/` của project công ty chứa thông tin nội bộ. Trước khi push lên Git cá nhân, kiểm tra chủ dự án đã quyết định ngăn này được đi kèm hay ở lại máy.
+- Remote là `https://github.com/TrungNN1909/Utroll.git`, nhánh `main`. Repo này đang **công khai**.
+- Ngày 04/12/2026 chủ dự án quyết định push toàn bộ, kể cả `Bộ nhớ/Cozy Wash`, sau khi được báo repo công khai. Với project mới, hỏi lại trước lần push đầu tiên có ngăn `Bộ nhớ/` của project đó.
+- Vì repo công khai, tuyệt đối không ghi mật khẩu, khóa API, token hay dữ liệu cá nhân của người khác vào bộ não.
 
 ## Dùng cho project khác
 

@@ -18,3 +18,10 @@ Chỉ thêm mục mới ở cuối. Mỗi mục: ngày, việc đã làm, kết 
 - Chưa build Windows: Unity Editor của chủ dự án đang mở project này (scene `Wash`), script build cần Editor đóng.
 - Codex: chủ dự án sẽ tự tạo tài khoản và mở Codex bằng tay, sau đó mới bảo Utroll kết nối. Chưa làm gì với Codex.
 - Còn dở: địa chỉ Git cá nhân và quyết định ngăn `Bộ nhớ/Cozy Wash` có đi kèm khi push hay không; build Windows; commit các thay đổi tài liệu trong repo game; dòng trạng thái lệch ở GDD Grooming v0.2.
+
+## 04/12/2026 · Nối bộ não với GitHub cá nhân
+
+- Chủ dự án đưa remote `https://github.com/TrungNN1909/Utroll.git`. Utroll báo repo đang công khai; chủ dự án xác nhận vẫn push toàn bộ.
+- Đã thêm remote `origin` và gộp commit khởi tạo có sẵn trên GitHub (chỉ có `.gitignore`).
+- Lệnh push từ phiên Utroll không chạy được: máy chưa lưu đăng nhập GitHub và phiên này không mở được cửa sổ đăng nhập. Chủ dự án cần tự chạy `git push -u origin main` một lần trong terminal để đăng nhập; các lần sau Utroll push được.
+- Còn dở: lần push đầu tiên; build Windows; commit các thay đổi tài liệu trong repo game; dòng trạng thái lệch ở GDD Grooming v0.2.
