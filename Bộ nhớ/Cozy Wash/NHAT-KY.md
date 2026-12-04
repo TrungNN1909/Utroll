@@ -48,3 +48,16 @@ Chỉ thêm mục mới ở cuối. Mỗi mục: ngày, việc đã làm, kết 
 - Rủi ro Builder tự nêu: hướng mô hình đầu vòi chọn bằng suy luận; khăn phóng to có thể lẹm vào thân; trên Windows 540×960 mép dưới khăn không giữ được cách điểm chạm 16 dp; màn Request còn câu "Inspect Oink to discover each task."; câu "Oink is all clean!" không hiện vì bước cuối chuyển thẳng sang DIY.
 - Ghi nhận: lúc đầu phiên có một Unity Editor khác mở project `uc1---prank-card-game`; sau lượt Builder thì tiến trình đó không còn. Builder báo không chạm tiến trình Unity nào ngoài của mình; Utroll không xác định được ai đóng.
 - Còn dở: chủ dự án chơi thử 0.3.0 và trả lời C1–C3; commit mã (nhánh `oink-v0.3`) và tài liệu khi chủ dự án cho phép; art đồ dùng mới.
+
+## 04/12/2026 · Utroll chơi thử 0.3.0 bằng chuột, ba vòng sửa (B02–B04)
+
+- Chủ dự án cho phép Utroll mượn chuột để kiểm hình ảnh, và cho phép mượn lại sau mỗi lần sửa mà không cần hỏi. Utroll viết một script PowerShell tạm (ngoài repo) dùng `state.json` của chế độ `--salon-qa-dir` để bấm nút, kéo chuột và chụp cửa sổ game; không cài thêm gói nào.
+- Vòng 1 (bản B01): giao diện, ngăn kéo, xoay, cầm vòi, đồ sai, booster "It's right here!" đều đúng. Lỗi chặn: nhìn từ dưới, tia nước vẽ ngang qua mảng bùn mà không rửa, bước 1 kẹt ở 98,7%; tia quá ngắn; vòi lúc chờ nhỏ.
+- B02: Builder dựng lại tia trong mặt phẳng nhìn, điểm rửa là chỗ tia đè lên pet trên màn hình. Vòng 2: bước 1 hoàn thành (134 giây quét tự động), sang bước 2 đúng lời nhắc, đồ giữ qua bước. Lỗi mới: tia không còn được vẽ; đầu vòi bị bệ che; ống dây vắt qua pet; vòi lọt mép phải.
+- B03: sửa đủ bốn lỗi. Builder thêm chế độ tự kiểm `--oink-visual-audit` (chụp 97 ảnh cho cả 5 bước, không cần chuột) và `--oink-reach-audit`. Vòng 3: Utroll xác nhận tia hiện ở năm vị trí cầm vòi. Lỗi mới: đóng game từ màn chăm sóc thì crash trong `D3D12Core.dll` (0xc0000005) lúc thoát; save vẫn ghi trước đó.
+- B04: nguyên nhân là material thứ hai (ZTest Always) dùng để vẽ tia; Builder bỏ material đó và dời tia ra trước theo trục camera. Builder chạy 27 lần thoát không crash. Vòng 4: Utroll chơi và đóng game hai lần (19:21, 19:22), không có sự kiện crash, tia vẫn hiện.
+- Kết quả cuối do Utroll tự chạy: FlowChecks `PASS combinations=3086 levels=11 tasks=66`; `Build.ps1` thành công. Ảnh các vòng ở `Cozy Wash - Build\Builds\QA-0.3.0-pass1..4` và `QA-0.3.0-audit` (thư mục `Builds` không vào Git).
+- Utroll tự chơi bằng chuột tới cuối bước 2 (98,8%). Bước 3–5, bảng mua booster và lời nhắc từng bước chỉ được xác nhận qua ảnh audit của Builder (Utroll đã xem ảnh bảng mua, bọt biển bước 3, khăn bước 5). Chưa ai thử: booster khi chỗ bẩn bị khuất (trừ lượt và tự quay) trên bản thật, mua booster bằng xu, video mô phỏng, DIY sau ca, lưu và mở lại giữa bước.
+- Quan sát để chủ dự án quyết: kéo góc nhìn xuống dưới 0° thì phòng và bệ biến mất (cơ chế cũ); lớp dầu gội ở bước 2 rất mờ (cơ chế cũ); mỗi bước mất hơn 2 phút khi quét tự động.
+- Bài học làm việc: Builder không nhìn được game nên sửa hình ảnh dễ gây lỗi mới. Từ B03 Builder phải tự chụp và xem ảnh trước khi trả bài; nên giữ chế độ audit này cho các story sau.
+- Còn dở: chủ dự án chơi thử và trả lời C1–C3; commit mã ở nhánh `oink-v0.3` và tài liệu ở checkout chính khi chủ dự án cho phép; bỏ hoặc giữ các file QA (`OinkVisualAudit.cs`, `OinkReachAudit.cs`) khi gộp; viết lại hai bài PlayMode Oink; art đồ dùng mới.

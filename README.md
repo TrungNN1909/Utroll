@@ -45,6 +45,8 @@ Utroll nhận yêu cầu, chia việc, kiểm thành phẩm rồi báo lại. B�
 
 Việc nhỏ (vài lệnh, một chỗ sửa) Utroll tự làm, không tạo agent.
 
+Với việc sửa hình ảnh hoặc cảm giác chơi trong game: agent viết mã phải có cách tự nhìn kết quả (chế độ QA tự chụp ảnh, không dùng chuột thật) và phải xem ảnh trước khi trả bài. Utroll vẫn tự chơi thử bản build trước khi báo chủ dự án, và chỉ mượn chuột khi chủ dự án cho phép. Rút ra từ Cozy Wash 0.3.0 ngày 04/12/2026: hai vòng sửa mù liên tiếp đều sinh lỗi mới.
+
 Agent theo vai trò nằm trong `.claude/agents/` của từng repo. Claude Code chỉ tự nhận các agent này khi phiên mở đúng gốc repo. Khi tên agent không có trong danh sách, gọi một agent thường với model ở bảng trên và yêu cầu nó đọc tệp vai trò trước khi làm. Việc chỉ đọc hoặc phép thử kết nối dùng effort low.
 
 ## Vị trí và Git
