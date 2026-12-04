@@ -27,17 +27,21 @@ Cozy Pet Wash. Chủ mang thú đến gửi ở trại. Người chơi nghe yêu
 - Catalog có 11 ca, 66 bước. Các loài khác vẫn dùng luồng cũ.
 - Farm Boarding v1.2 đã duyệt: lobby tiếng Anh 4 khu, idle tính cả thời gian offline.
 - FlowChecks đã chạy lại trên máy này ngày 04/12/2026: `PASS combinations=1334 levels=11 tasks=66`.
-- Build Win64 đã chạy lại trên máy này ngày 04/12/2026 từ commit `519cd06`: thành công, game mở được, log không lỗi. Bản chơi ở `D:\TrungNN\Cozy Wash\Cozy Wash - Build\Builds\Windows\Choi-ca-Un.cmd`.
+- Build Win64 gốc (0.2.2, commit `519cd06`) đã chạy lại trên máy này ngày 04/12/2026: thành công. Thư mục `Cozy Wash - Build\Builds\Windows` hiện chứa bản 0.3.0 (xem mục "Việc đang làm").
 
 ## Hai checkout trên máy này
 
 - `Cozy Wash - Project`: checkout chính, chủ dự án thường mở bằng Unity Editor. Không build bằng script ở đây khi Editor đang mở.
 - `Cozy Wash - Build`: git worktree của cùng repo, dùng để build và để Builder làm việc mà không làm Editor của chủ dự án biên dịch lại. Build tại đây mất khoảng 40 giây.
 
-## Việc đang làm: CW-10 Camera Director
+## Việc đang làm: Grooming v0.3 cho ca Ủn (bản 0.3.0)
 
-- Designer đã viết đề xuất ngày 04/12/2026: `Docs/Camera-v0.1/GDD-Camera-Director-v0.1-DRAFT.md` và `Phe-duyet-v0.1.md` (9 quyết định, trạng thái "Đề xuất — chưa duyệt"). Phạm vi: chỉ ca Ủn.
-- Chờ chủ dự án duyệt. Chưa giao Builder, chưa sửa code.
+- Nguồn: chỉ đạo trực tiếp của chủ dự án ngày 04/12/2026 sau khi chơi thử 0.2.2. Đặc tả: `Docs/Grooming-v0.3/GDD-Tool-Interaction-v0.3-DRAFT.md` và `Phe-duyet-v0.3.md` trong checkout chính (chưa commit). Gồm 9 quyết định của chủ dự án, 19 mặc định của Designer (MĐ-01…19) và 3 câu hỏi C1–C3 chờ chủ dự án.
+- Nội dung: bỏ kính lúp bắt buộc và hai nút ◀ ▶; lời nhắc theo bước; ngăn kéo 4 ô + mũi tên mở hàng hai; kéo trên màn hình hoặc pet để xoay, chạm đồ để cầm, đồ nhấc trên ngón; booster Kính tìm chỗ (tặng 3, giá 2.000 xu, video +2); tia nước theo đường đạn; đồ to hơn bằng model sẵn có.
+- Mã: Builder đã làm đủ 5 pha ở worktree `Cozy Wash - Build`, nhánh `oink-v0.3`, **chưa commit** (21 file sửa, 5 file mới). FlowChecks: `PASS combinations=1385 levels=11 tasks=66`. Build Win64 0.3.0 thành công, khởi động không lỗi.
+- **Chưa ai nhìn thấy màn chăm sóc của bản 0.3.0.** Mọi thứ về hình ảnh, cảm giác kéo, tia nước và cỡ đồ đang ở trạng thái "đã viết mã, chưa chạy thử". Chờ chủ dự án chơi thử.
+- Việc art riêng còn lại: model và icon mới cho đồ dùng (chủ dự án muốn tham khảo game Cozy Repair).
+- Đề xuất Camera v0.1 (CW-10) không được duyệt và bị v0.3 thay một phần; xem mục 1.2 của GDD v0.3.
 
 ## Đang chờ, chưa được duyệt
 
