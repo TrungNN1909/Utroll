@@ -78,3 +78,22 @@ Việc còn dở:
 
 - Checkout chính (`master`) vẫn giữ các bản tài liệu chưa commit, nội dung giống hệt bản đã commit ở nhánh. Khi gộp `oink-v0.3` vào `master` tại checkout đó, Git sẽ chặn vì các tệp chưa theo dõi trùng tên; cần bỏ các bản đó trước (hỏi chủ dự án). `PROJECT-STATE.md` ở checkout chính chưa có mục nhánh mới.
 - Chủ dự án chưa chơi thử bản 0.3.0 đã sửa; C1–C3 và MĐ-01…19 còn chờ.
+
+## 05/12/2026 · Vòi nước của Ủn: hướng bắn cố định (GR-03-B05, B06)
+
+Chủ dự án chơi bản 0.3.0 và báo: cầm vòi không tự nhiên, kéo sang trái hay sang phải thì vòi vẫn bị ghim vào một chỗ trên Ủn.
+
+- Nguyên nhân (đọc mã): từ B02, `AimArc` trong `OinkWaterArc.cs` cho đầu vòi luôn xoay về giữa thân Ủn. Lệch với GDD 5.4 mà Utroll đã không bắt được ở bốn vòng chơi thử trước.
+- Sửa tài liệu trước: thêm vào GDD 5.4 câu "hướng đầu vòi cố định trên màn hình"; thêm vào mục 8 các số đã làm và giới hạn độ cong.
+- B05: hướng bắn cố định 68°, nghiêng trái. Utroll xem ảnh tự chụp và trả lại vì ba lỗi: vòi đặt trên lưng mà không rửa, đầu vòi khựng trước mép phải nên không tới mõm, tia hụt dừng lơ lửng.
+- B06: sửa cả ba. Hằng số cuối: tốc độ 1,45 H/s, trọng lực 3,4 H/s², cản 0,6/s, bay tối đa 3 s. Ở hai mép chỉ kẹp đầu vòi, cán và ống được chạy ra ngoài màn hình.
+- Đã kiểm: FlowChecks `PASS combinations=2575 levels=11 tasks=66` (Utroll tự chạy lại). Reach audit của Builder: 0,000% vùng bùn không rửa được qua mọi góc; ở góc mặc định phần thấy mà không với tới còn 0,011%. Utroll kéo vòi bằng chuột trên bản build 12:48: vòi theo tay sang trái, phải, lên, xuống; tiến độ bước 1 lên 41% sau một lượt quét; đóng game không có sự kiện crash. Ảnh ở `Builds\QA-0.3.0-pass5`.
+- Chưa commit: 8 tệp đổi trong worktree `Cozy Wash - Build` sau commit `9ae11b0`.
+
+Còn lại:
+
+- Tia trúng bụng gần như thẳng (cong 2–3%); chỉ tia hụt mới cong rõ. Chờ chủ dự án xem.
+- Khi đầu vòi ở phía trên lưng, ống dây chạy ngang qua thân Ủn.
+- Chủ dự án cần đóng cửa sổ game đang mở rồi mở lại mới thấy bản sửa.
+
+Bài học cho Utroll: khi chơi thử phải thử đúng động tác người chơi sẽ làm (rê đồ qua lại trên pet), không chỉ kiểm "có rửa được hết không".
