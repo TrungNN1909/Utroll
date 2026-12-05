@@ -97,3 +97,17 @@ Còn lại:
 - Chủ dự án cần đóng cửa sổ game đang mở rồi mở lại mới thấy bản sửa.
 
 Bài học cho Utroll: khi chơi thử phải thử đúng động tác người chơi sẽ làm (rê đồ qua lại trên pet), không chỉ kiểm "có rửa được hết không".
+
+## 05/12/2026 · Grooming v0.4 cho ca Ủn: tinh chỉnh cảm giác (GR-04-D01, B01, B02)
+
+Chủ dự án nói các bước đã ổn và giao sáu ý: FX nước như game tham chiếu, đồ theo tay có độ trễ nhẹ, bùn đậm và tan nhanh, sáng hơn kèm bản thử đồ 2D, bỏ đồ 3D xung quanh và xoay tròn pet, thay bốn chấm bằng tâm ngắm 2D.
+
+- Designer viết `Docs/Grooming-v0.4/` (MĐ-20…36, bốn câu hỏi C1–C4), đã commit ở nhánh `oink-v0.3` (`ca6d28c`).
+- B01: Builder làm cả sáu ý, đổi phiên bản thành 0.4.0. Utroll chơi bằng chuột và trả lại vì: splash chỉ 1–2 px gần như không thấy, bước xả bọt kẹt ở 99,5% vì chút bọt ở móng, chai dầu gội nhìn thành khối tròn hồng, vùng bấm cầm đồ nhỏ.
+- B02: giọt splash to gấp ba, thêm chớp va chạm và giọt bùn văng; phần sót tự tan khi xong bước; ngưỡng xả bọt còn ≤ 3%; chai nằm nghiêng đúng dáng; vùng cầm đồ rộng hơn; sửa lỗi kẹt bước khi xong đúng lúc cầm đồ sai.
+- Đã kiểm: FlowChecks `PASS combinations=3343 levels=11 tasks=66` (Utroll tự chạy). Utroll chơi trọn năm bước bằng chuột trên bản build 16:45 tới màn trang trí; bấm lệch tâm 43 px vẫn cầm được bọt biển và khăn; đóng game 0 sự kiện crash. Bước 1 xong sau khoảng 17–19 s quét (bản cũ 83–90 s).
+- Chưa đạt theo đặc tả, đã ghi ở mục 11 của GDD v0.4: độ chênh bùn với da (29–38, cần 40), góc tối chỉ sáng thêm 4,6 L* (cần 12), bước 4 giảm 34–65% (cần 50%).
+- Chưa kiểm bằng tay: độ trễ theo tay (chỉ có số đo tự động), booster, Reduced Motion.
+- Mã v0.4 chưa commit; chờ chủ dự án chơi và cho phép.
+
+Bài học cho Utroll: số trong đặc tả đạt chưa chắc mắt thấy đạt (giọt đúng số nhưng chỉ 1–2 px). Với hiệu ứng hình ảnh, phải phóng to ảnh thật ở đúng cỡ màn chơi trước khi nhận.

@@ -51,7 +51,7 @@ Cozy Pet Wash. Chủ mang thú đến gửi ở trại. Người chơi nghe yêu
 2. Áp dụng cho các level còn lại.
 3. Quay lại làm lobby để hoàn thiện MVP.
 
-Chủ dự án đã chơi bản 0.3.0 kèm bản sửa vòi và nói "Các bước tôi thấy ổn rồi". Bản sửa vòi đã commit ở nhánh `oink-v0.3` (`2e70b2f`).
+Chủ dự án đã chơi bản 0.3.0 kèm bản sửa vòi và nói "Các bước tôi thấy ổn rồi". Bản sửa vòi đã commit ở nhánh `oink-v0.3` (`2e70b2f`). Grooming v0.4: đặc tả đã commit (`ca6d28c`); bản Windows 0.4.0 đã build và Utroll đã chơi thử ngày 05/12/2026, mã chưa commit, chờ chủ dự án chơi và trả lời C1–C4 trong `Docs/Grooming-v0.4/Phe-duyet-v0.4.md`.
 
 ## Đang chờ, chưa được duyệt
 
