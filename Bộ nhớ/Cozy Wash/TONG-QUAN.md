@@ -1,6 +1,6 @@
 # Cozy Wash · Tổng quan
 
-Cập nhật: 04/12/2026, đọc từ commit `519cd06` nhánh `master`.
+Cập nhật: 05/12/2026. `master` ở commit `519cd06`; việc đang làm nằm ở nhánh `oink-v0.3`.
 
 Nguồn sự thật là tài liệu trong repo. File này chỉ tóm tắt và chỉ đường. Khi lệch, tin repo.
 
@@ -36,9 +36,9 @@ Cozy Pet Wash. Chủ mang thú đến gửi ở trại. Người chơi nghe yêu
 
 ## Việc đang làm: Grooming v0.3 cho ca Ủn (bản 0.3.0)
 
-- Nguồn: chỉ đạo trực tiếp của chủ dự án ngày 04/12/2026 sau khi chơi thử 0.2.2. Đặc tả: `Docs/Grooming-v0.3/GDD-Tool-Interaction-v0.3-DRAFT.md` và `Phe-duyet-v0.3.md` trong checkout chính (chưa commit). Gồm 9 quyết định của chủ dự án, 19 mặc định của Designer (MĐ-01…19) và 3 câu hỏi C1–C3 chờ chủ dự án.
+- Nguồn: chỉ đạo trực tiếp của chủ dự án ngày 04/12/2026 sau khi chơi thử 0.2.2. Đặc tả: `Docs/Grooming-v0.3/GDD-Tool-Interaction-v0.3-DRAFT.md` và `Phe-duyet-v0.3.md` đã commit ở nhánh `oink-v0.3`; checkout chính còn giữ bản chưa commit giống hệt. Gồm 9 quyết định của chủ dự án, 19 mặc định của Designer (MĐ-01…19) và 3 câu hỏi C1–C3 chờ chủ dự án.
 - Nội dung: bỏ kính lúp bắt buộc và hai nút ◀ ▶; lời nhắc theo bước; ngăn kéo 4 ô + mũi tên mở hàng hai; kéo trên màn hình hoặc pet để xoay, chạm đồ để cầm, đồ nhấc trên ngón; booster Kính tìm chỗ (tặng 3, giá 2.000 xu, video +2); tia nước theo đường đạn; đồ to hơn bằng model sẵn có.
-- Mã: Builder đã làm đủ 5 pha và ba vòng sửa (B02–B04) ở worktree `Cozy Wash - Build`, nhánh `oink-v0.3`, **chưa commit**. FlowChecks: `PASS combinations=3086 levels=11 tasks=66`. Build Win64 0.3.0 thành công.
+- Mã: Builder đã làm đủ 5 pha và ba vòng sửa (B02–B04) ở worktree `Cozy Wash - Build`, nhánh `oink-v0.3`, đã commit trên máy ngày 05/12/2026 (`9af2935`, `6750ba0`, `9ae11b0`), chưa push, chưa gộp vào `master`. FlowChecks: `PASS combinations=3086 levels=11 tasks=66`. Build Win64 0.3.0 thành công.
 - Utroll đã chơi thử bằng chuột bốn vòng: giao diện, ngăn kéo, xoay, cầm vòi, tia nước, đồ sai, hoàn thành bước 1 và sang bước 2 đều đúng; đóng game không crash. Bước 3–5 và bảng mua booster mới xác nhận qua ảnh tự chụp của Builder. Chi tiết và phần chưa thử ở nhật ký ngày 04/12/2026.
 - Công cụ kiểm không cần chuột (trong worktree): `CozyPetWash.exe --salon-qa-dir <thư mục tạm> --oink-visual-audit -screen-width 432 -screen-height 768 -screen-fullscreen 0` chụp 97 ảnh cho cả 5 bước; `--oink-reach-audit` kiểm mọi vùng bùn có rửa tới được; `--oink-quit-test hose|contact|lobby` kiểm thoát game.
 - Chờ chủ dự án chơi thử và trả lời C1–C3.

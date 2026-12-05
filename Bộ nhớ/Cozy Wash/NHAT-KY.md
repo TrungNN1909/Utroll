@@ -61,3 +61,20 @@ Chỉ thêm mục mới ở cuối. Mỗi mục: ngày, việc đã làm, kết 
 - Quan sát để chủ dự án quyết: kéo góc nhìn xuống dưới 0° thì phòng và bệ biến mất (cơ chế cũ); lớp dầu gội ở bước 2 rất mờ (cơ chế cũ); mỗi bước mất hơn 2 phút khi quét tự động.
 - Bài học làm việc: Builder không nhìn được game nên sửa hình ảnh dễ gây lỗi mới. Từ B03 Builder phải tự chụp và xem ảnh trước khi trả bài; nên giữ chế độ audit này cho các story sau.
 - Còn dở: chủ dự án chơi thử và trả lời C1–C3; commit mã ở nhánh `oink-v0.3` và tài liệu ở checkout chính khi chủ dự án cho phép; bỏ hoặc giữ các file QA (`OinkVisualAudit.cs`, `OinkReachAudit.cs`) khi gộp; viết lại hai bài PlayMode Oink; art đồ dùng mới.
+
+## 05/12/2026 · Commit Grooming v0.3 vào nhánh `oink-v0.3`
+
+Chủ dự án bấm "Commit vào nhánh" (commit trên máy, không push).
+
+- Chép tài liệu chưa commit từ checkout chính sang worktree `Cozy Wash - Build` rồi commit ở đó, vì Editor của chủ dự án đang mở checkout chính.
+- Ba commit trên nhánh `oink-v0.3`, gốc `519cd06`:
+  - `9af2935` Designer Main thành subagent `game-designer`, Builder dùng opus.
+  - `6750ba0` Đề xuất Camera Director v0.1 (không được duyệt).
+  - `9ae11b0` Grooming v0.3 cho ca Ủn: tài liệu `Docs/Grooming-v0.3`, mã, FlowChecks, bản 0.3.0.
+- Trước khi commit: chạy lại FlowChecks, `PASS combinations=3086 levels=11 tasks=66`. Sửa dòng trạng thái "Chưa build" trong GDD và phiếu v0.3 thành đã build 0.3.0, thêm mục nhánh `oink-v0.3` vào `PROJECT-STATE.md`.
+- Chưa push. Chưa gộp vào `master`.
+
+Việc còn dở:
+
+- Checkout chính (`master`) vẫn giữ các bản tài liệu chưa commit, nội dung giống hệt bản đã commit ở nhánh. Khi gộp `oink-v0.3` vào `master` tại checkout đó, Git sẽ chặn vì các tệp chưa theo dõi trùng tên; cần bỏ các bản đó trước (hỏi chủ dự án). `PROJECT-STATE.md` ở checkout chính chưa có mục nhánh mới.
+- Chủ dự án chưa chơi thử bản 0.3.0 đã sửa; C1–C3 và MĐ-01…19 còn chờ.
