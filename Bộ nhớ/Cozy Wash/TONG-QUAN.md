@@ -45,6 +45,14 @@ Cozy Pet Wash. Chủ mang thú đến gửi ở trại. Người chơi nghe yêu
 - Việc art riêng còn lại: model và icon mới cho đồ dùng (chủ dự án muốn tham khảo game Cozy Repair).
 - Đề xuất Camera v0.1 (CW-10) không được duyệt và bị v0.3 thay một phần; xem mục 1.2 của GDD v0.3.
 
+## Lộ trình chủ dự án nêu ngày 05/12/2026
+
+1. Tối ưu cảm giác vuốt và trải nghiệm ở ca Ủn (Grooming v0.4: FX nước, đồ theo tay có độ trễ nhẹ, bùn đậm và tan nhanh, ánh sáng sáng hơn, thử đồ 2D, bỏ đồ 3D xung quanh và xoay tự do, dấu gợi ý kiểu crosshair). Tham chiếu FX: game web Muddy Pig Wash (`keifurukawafunnych.com/games/mud-pig-wash/`).
+2. Áp dụng cho các level còn lại.
+3. Quay lại làm lobby để hoàn thiện MVP.
+
+Chủ dự án đã chơi bản 0.3.0 kèm bản sửa vòi và nói "Các bước tôi thấy ổn rồi". Bản sửa vòi đã commit ở nhánh `oink-v0.3` (`2e70b2f`).
+
 ## Đang chờ, chưa được duyệt
 
 - Kiểm khăn, rung và FPS trên Galaxy A50 (cần thiết bị thật).
