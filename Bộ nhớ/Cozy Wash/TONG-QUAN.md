@@ -1,6 +1,6 @@
 # Cozy Wash · Tổng quan
 
-Cập nhật: 05/12/2026. `master` ở commit `519cd06`; việc đang làm nằm ở nhánh `oink-v0.3`.
+Cập nhật: 06/12/2026. `master` ở commit `519cd06`; việc đang làm nằm ở nhánh `oink-v0.3` (đã có bản MVP v0.5, xem mục "Việc đang làm: MVP v0.5").
 
 Nguồn sự thật là tài liệu trong repo. File này chỉ tóm tắt và chỉ đường. Khi lệch, tin repo.
 
@@ -44,6 +44,20 @@ Cozy Pet Wash. Chủ mang thú đến gửi ở trại. Người chơi nghe yêu
 - Chờ chủ dự án chơi thử và trả lời C1–C3.
 - Việc art riêng còn lại: model và icon mới cho đồ dùng (chủ dự án muốn tham khảo game Cozy Repair).
 - Đề xuất Camera v0.1 (CW-10) không được duyệt và bị v0.3 thay một phần; xem mục 1.2 của GDD v0.3.
+
+## Việc đang làm: MVP v0.5 (build 06/12/2026, chờ chủ dự án xem)
+
+- Nguồn: chỉ đạo ngày 05/12/2026, lưu nguyên văn ở `Docs/MVP-v0.5/Chi-dao-05-12-2026.md`. Grooming v0.4 đã được duyệt cùng ngày (chọn đồ 2D).
+- Đặc tả: ba GDD trong `Docs/MVP-v0.5/` và phiếu `Phe-duyet-v0.5.md` (phần E là kết quả build, phần C là 18 câu hỏi chờ chủ dự án).
+- Có gì: 11 ca chơi theo cách của Ủn với HUD mới; farm lobby 3D kéo ngang (Tiệm 4 cấp, 3 khu, 12 ô decor, thú tự đi); tab Shop – House – Upgrade; 6 đồ × 10 cấp; quà Daily và Welcome Week; nút video cho thưởng ngay; không lưu bước giữa ca.
+- Mở bản demo: `Cozy Wash - Build\Builds\Windows\Choi-MVP.cmd`.
+- Mã nằm trọn trên nhánh `oink-v0.3` (commit `fd0c993`, đã push lên git công ty ngày 06/12/2026); nhánh tạm `mvp-lobby` đã gộp vào. Chưa gộp vào `master`.
+- Gói cho Codex vẽ UI: `Docs/MVP-v0.5/UI-Art-Brief/`. Chỉ vẽ sau khi chủ dự án duyệt vị trí UI.
+- Chưa làm: model Blender (máy chưa cài Blender), APK/AAB, kiểm trên Galaxy A50, làm lại màn kết quả (chủ dự án nói để sau).
+
+## Quy tắc git chủ dự án dặn ngày 05/12/2026
+
+Project push lên git công ty (remote `origin` của repo project). Bộ não là repo riêng trên GitHub cá nhân, chỉ push khi chủ dự án bảo. Không trộn hai bên.
 
 ## Lộ trình chủ dự án nêu ngày 05/12/2026
 

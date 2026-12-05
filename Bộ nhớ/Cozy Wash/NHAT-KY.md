@@ -111,3 +111,27 @@ Chủ dự án nói các bước đã ổn và giao sáu ý: FX nước như gam
 - Mã v0.4 chưa commit; chờ chủ dự án chơi và cho phép.
 
 Bài học cho Utroll: số trong đặc tả đạt chưa chắc mắt thấy đạt (giọt đúng số nhưng chỉ 1–2 px). Với hiệu ứng hình ảnh, phải phóng to ảnh thật ở đúng cỡ màn chơi trước khi nhận.
+
+## 05–06/12/2026 · MVP v0.5: 11 ca kiểu Ủn, farm lobby 3D, nâng cấp đồ (GR-05, LB-05, EC-05)
+
+Chủ dự án duyệt Grooming v0.4 (chọn đồ 2D), dặn project phải push lên git công ty, bộ não là phần riêng. Sau đó giao một chỉ đạo lớn cho MVP: năm điểm sửa màn chơi, cho mọi thú chơi như Ủn, đổi lobby 2D sang 3D, làm lại toàn bộ UI bằng placeholder để duyệt vị trí, tab Shop – House – Upgrade, nút video cho thưởng ngay, bỏ lưu bước. Chủ dự án vắng mặt và dặn "cứ làm lần lượt cho đến hết". Lời chỉ đạo lưu nguyên văn ở `Docs/MVP-v0.5/Chi-dao-05-12-2026.md`.
+
+- Tài liệu trước: ba GDD trong `Docs/MVP-v0.5/` (màn chơi MĐ-40…69, lobby và UI MĐ-70…109, kinh tế MĐ-110…134) và phiếu `Phe-duyet-v0.5.md`. Ba tệp lệch nhau ở sức chứa farm, mã tham chiếu, thanh chỉ số; Utroll giao Designer khớp lại và ghi 9 quyết định khớp ở phần D của phiếu.
+- Chạy hai đường song song: màn chơi trên `oink-v0.3`, lobby trên nhánh tạm `mvp-lobby` trong một worktree riêng. Builder lobby gộp mốc của màn chơi về sau mỗi pha; cuối cùng gộp `mvp-lobby` vào `oink-v0.3`, không xung đột chữ, một lỗi biên dịch do trùng tên lớp.
+- Màn chơi qua năm vòng: gel dầu gội lúc đầu trắng đục, rồi xám bầm, cuối cùng xanh ngọc hơi trong; da ướt lúc đầu lấm tấm dày, sau thưa và ngẫu nhiên; khăn và máy sấy chậm 65–153 s, nhân tốc độ gốc lên còn 30–50 s.
+- Builder màn chơi hết ngữ cảnh giữa pha 3; Utroll commit phần đã xong rồi mở Builder mới với brief tự đủ.
+- Utroll tự chơi bằng chuột trên bản gộp: trọn ca 1 (Ủn) và ca 2 (Mận), chọn sai đồ, kính lúp, màn trang trí, nhận Welcome Week ×2, mua vòi cấp 2, mua decor, popup mở khu, popup nâng Tiệm, thẻ thông tin thú. Không crash.
+- Khi chơi tay, thanh tiến độ hay dừng ở 89–91% dù kịch bản tự chơi của Builder qua hết. Utroll hạ ngưỡng tự hoàn thành từ 92% xuống 90% (vẫn trong khoảng 90–95% chủ dự án nêu), build lại, ghi vào phiếu D9.
+- Đã kiểm: FlowChecks `PASS combinations=3753 levels=11 tasks=66` (Utroll tự chạy). Trên bản ngưỡng 90% (DLL 01:20 ngày 06/12), Utroll chạy lại kịch bản đủ 11 ca: cả 11 ca xong, 98–170 s mỗi ca, 269 lần chọn đồ bằng chạm trên toolbar, 0 lần phải gọi tắt. Vòng dài 11 ca + REPLAY, thoát giữa ca và ba tỉ lệ màn là số của Builder trên bản 92%.
+- Gói cho Codex vẽ UI: `Docs/MVP-v0.5/UI-Art-Brief/` (ảnh mọi màn, toạ độ JSON, `README-CODEX.md`). Chưa chạy Codex vì Codex phải hỏi chủ dự án về phong cách và chủ dự án phải duyệt vị trí UI trước.
+- Chưa làm: model 3D bằng Blender (máy chưa cài Blender), APK/AAB, kiểm trên Galaxy A50.
+- Mở bản demo: `Cozy Wash - Build\Builds\Windows\Choi-MVP.cmd`.
+- Project: commit `fd0c993` trên `oink-v0.3`, đã push lên git công ty ngày 06/12/2026. Worktree tạm của nhánh lobby đã gỡ.
+
+Còn yếu, đã ghi ở phần E của phiếu: lớp ướt khi lau khăn còn nhẹ, vệt gió máy sấy nhạt, vòi cấp 2 chỉ mạnh hơn 7%, chữ lẫn Anh – Việt, vài chỗ UI chồng nhau ở lobby.
+
+Bài học cho Utroll:
+
+- Kịch bản tự chơi biết chỗ sót nên luôn qua bước; tay người thì không. Ngưỡng hoàn thành phải thử bằng tay với kiểu quét "ngốc" (quét hai mặt bên) trước khi tin số của Builder.
+- Khi hai Builder chạy song song, đừng mượn chuột chơi thử: cửa sổ kiểm thử của Builder giành focus và game tự tạm dừng. Chờ mọi Builder nghỉ rồi mới chơi.
+- Brief cho Builder mới phải tự đủ (nhánh, commit, việc đã xong, việc còn lại), vì Builder cũ có thể hết ngữ cảnh giữa chừng.
