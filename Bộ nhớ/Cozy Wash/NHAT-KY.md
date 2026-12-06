@@ -155,3 +155,27 @@ Chủ dự án trả lời 18 câu hỏi và chỉ đạo thêm về thang xu. N
 - Chủ dự án bảo **tạm dừng** trước khi Utroll kịp giao Designer và Builder: chưa sửa mã nào theo các câu trả lời trên.
 - **Codex không chạy trên máy này mà ở máy khác.** Utroll đóng gói tự đủ để chủ dự án gửi đi: `Cozy Wash - Build\Builds\Goi-Codex-UI-2026-12-06` và tệp `.zip` cùng tên (117 tệp, 10,2 MB): `README-CODEX.md`, ảnh lobby và màn chơi, hai tệp JSON toạ độ, `current-art/` (ảnh UI tạm), `tai-lieu/` (hai GDD UI), `art-out/` trống. README có mục 2.1 liệt kê thay đổi đã quyết nhưng chưa có trong ảnh chụp.
 - Project: commit `f50a5f3` (chỉ tài liệu) trên `oink-v0.3`, đã push lên git công ty.
+
+### 06–07/12/2026 · Làm theo trả lời của chủ dự án: 9 thú chính thức, farm Blender, bộ sprite UI
+
+Chủ dự án bảo làm tiếp, gửi bộ sprite UI của Codex (161 PNG) và 9 model thú có xương và anim, bảo dựng lại farm bằng Blender, rồi dặn: "Không cần chờ tôi duyệt, xong bước nào làm tiếp bước tiếp theo". Nguyên văn các lời chỉ đạo ở `Docs/MVP-v0.5/Tra-loi-06-12-2026.md`.
+
+- **Đợt 1 và 2 (theo phần F của phiếu):** ngưỡng 95%, banner màn chăm sóc, toàn bộ chữ tiếng Anh, thang xu chia 100 và số gọn `10.1k`; khoá bậc đồ theo cấp Tiệm, chỉ số no và minh mẫn từng thú, thẻ thông tin thú, danh sách thú. Designer viết `Phieu-bo-sung-06-12.md` trước, Builder làm sau.
+- **Blender:** chủ dự án cho tải Blender portable 5.3.0 về `D:\TrungNN\Blender` (kiểm SHA-256 với trang blender.org). Phiên này không có Blender MCP nên chạy không giao diện bằng script. Một sub-agent dựng 42 model farm; Utroll gửi ảnh xem trước, chủ dự án nói "Farm oke rồi".
+- **Ba nhánh song song, mỗi nhánh một worktree:** gắn sprite UI (nhánh chính), 9 thú (`pets-9`), farm vào game (`farm-3d`). Gộp farm sạch; gộp 9 thú vướng hai tệp chữ và nhiều chỗ lệch nghĩa (bảng giá và phép kiểm còn tính 11 thú). Utroll gỡ xung đột chữ, giao một Builder khớp nối phần còn lại.
+- **Utroll tự quyết, ghi ở phần G của phiếu để chủ dự án đổi lại:** gợi ý chỗ sót MĐ-150 (thanh từ 85% đứng 5 giây thì hiện vòng ngắm miễn phí); giá cho 9 thú (decor và đồ nhân 0,85, MĐ-152); ảnh đại diện 3D tạm cho 5 loài Codex chưa vẽ; tên 5 thú mới.
+- **Lỗi cũ lộ ra:** mọi bản build trước đó chạy bằng bảng giá dự phòng trong mã, không đọc `Economy.json`, vì HUD đọc bảng giá lúc Unity còn đang nạp scene. Dòng log "Economy.json missing resource" có ở mọi bản build nhưng không ai lần theo cho tới khi cần đổi giá.
+- **Utroll chơi tay bằng chuột** trên bản gộp: các popup lobby, trọn ca Oink, đeo và tháo phụ kiện, mua decor và cấp đồ. Tìm ra bốn lỗi mà mọi kịch bản tự kiểm đều cho qua: ô ảnh lợn mặc định bị khoá ở Profile khi mới chơi; phông màn trang trí tối đi khi xoay thú quá 90°; phụ kiện đổi màu vì màu lấy theo vị trí trong danh sách thú (danh sách vừa đổi thứ tự); chạm biển khoá của khu không mở popup. Builder sửa, Utroll kiểm lại.
+- **Đã kiểm:** FlowChecks `PASS combinations=3680 levels=9 tasks=56` (Utroll tự chạy). Kịch bản tự chơi đủ 9 ca (97–298 s mỗi ca), tầm với tia nước 0% chỗ không rửa tới, vòng dài 9 ca + chơi lại, kiểm thử lobby và thẻ thú 0 lỗi là số của Builder.
+- **Còn yếu:** tia nước rơi cao hơn ngón khoảng 100 px, quét ngang không ngắm thì dừng ở 82–88%; ảnh đại diện hai kiểu; thú ở màn chăm sóc nhỏ hơn ảnh duyệt; gợi ý chỗ sót không hiện ở 4 trong 24 bước bị đứng. Chưa kiểm Galaxy A50, cảm ứng thật, APK; 8 ca còn lại chưa chơi tay.
+- **Giao cho chủ dự án:** `Builds\Windows-v05\Choi-MVP.cmd`, tệp nén `Builds\CozyPetWash-Windows-v05-2026-12-07.zip`, bốn cặp so sánh với ảnh đã duyệt ở `Builds\QA-v05\compare`, ảnh mọi màn ở `Builds\QA-v05\captures`.
+- Project: nhánh `oink-v0.3`, commit `e409f9e`, hơn remote 27 commit, chưa push (chủ dự án nói sẽ tự push). Worktree tạm đã gỡ.
+
+Bài học cho Utroll:
+
+- Dòng cảnh báo lặp lại trong log của mọi bản build không phải là "có sẵn từ trước nên bỏ qua". Ba Builder cùng báo dòng "missing resource" là "có từ trước"; lần theo thì ra game chưa từng đọc tệp giá. Thấy cảnh báo lặp thì giao lần nguyên nhân ngay.
+- Khi đổi thứ tự một danh sách (thú, đồ), tìm mọi chỗ lấy dữ liệu theo vị trí trong danh sách đó. Màu phụ kiện đổi mà không phép kiểm nào báo.
+- Kịch bản tự chơi và phép kiểm ảnh không thay được một lượt chơi tay: bốn lỗi trên chỉ lộ khi bấm như người chơi (hồ sơ mới tinh, xoay thú, chạm vào vật trông như bấm được).
+- Trong phiên này không gọi được sub-agent theo tên `unity-builder` hay `game-designer`; dùng loại `general-purpose` với model opus và bảo nó đọc tệp vai trò trong `.claude/agents/`.
+- Git Bash trên máy này tự đổi đối số trông giống đường dẫn Windows (`D:...`, dấu `\`) trước khi tới perl. Sửa tài liệu có đường dẫn thì viết lệnh vào tệp script rồi chạy tệp đó.
+- Gộp nhánh xong mà hai bên cùng đổi "số lượng" của một thứ (11 thành 9 thú) thì xung đột chữ chỉ là phần nhỏ; phải chạy lại phép kiểm ngay sau khi gộp và dành riêng một lượt khớp nối.

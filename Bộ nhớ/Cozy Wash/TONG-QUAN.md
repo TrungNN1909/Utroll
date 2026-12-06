@@ -1,6 +1,6 @@
 # Cozy Wash · Tổng quan
 
-Cập nhật: 06/12/2026. `master` ở commit `519cd06`; việc đang làm nằm ở nhánh `oink-v0.3` (đã có bản MVP v0.5, xem mục "Việc đang làm: MVP v0.5").
+Cập nhật: 07/12/2026. `master` ở commit `519cd06`; việc đang làm nằm ở nhánh `oink-v0.3` (bản MVP v0.5 tối 06/12 với 9 thú, farm Blender và UI mới; xem mục "MVP v0.5, bản tối 06/12/2026").
 
 Nguồn sự thật là tài liệu trong repo. File này chỉ tóm tắt và chỉ đường. Khi lệch, tin repo.
 
@@ -24,7 +24,7 @@ Cozy Pet Wash. Chủ mang thú đến gửi ở trại. Người chơi nghe yêu
 ## Đang ở đâu (Windows 0.2.2)
 
 - Ca heo Ủn chơi đủ 5 bước: rửa bùn, thoa dầu gội, chà bọt, xả, lau khăn. Mỗi bước mở kính lúp rồi tự chọn trong khay 4 dụng cụ (Tool Interaction v0.2, đã duyệt riêng cho Ủn).
-- Catalog có 11 ca, 66 bước. Các loài khác vẫn dùng luồng cũ.
+- Catalog lúc đó có 11 ca, 66 bước (từ tối 06/12/2026 trên nhánh `oink-v0.3` còn 9 ca, 56 bước).
 - Farm Boarding v1.2 đã duyệt: lobby tiếng Anh 4 khu, idle tính cả thời gian offline.
 - FlowChecks đã chạy lại trên máy này ngày 04/12/2026: `PASS combinations=1334 levels=11 tasks=66`.
 - Build Win64 gốc (0.2.2, commit `519cd06`) đã chạy lại trên máy này ngày 04/12/2026: thành công. Thư mục `Cozy Wash - Build\Builds\Windows` hiện chứa bản 0.3.0 (xem mục "Việc đang làm").
@@ -52,9 +52,20 @@ Cozy Pet Wash. Chủ mang thú đến gửi ở trại. Người chơi nghe yêu
 - Có gì: 11 ca chơi theo cách của Ủn với HUD mới; farm lobby 3D kéo ngang (Tiệm 4 cấp, 3 khu, 12 ô decor, thú tự đi); tab Shop – House – Upgrade; 6 đồ × 10 cấp; quà Daily và Welcome Week; nút video cho thưởng ngay; không lưu bước giữa ca.
 - Mở bản demo: `Cozy Wash - Build\Builds\Windows\Choi-MVP.cmd`.
 - Mã nằm trọn trên nhánh `oink-v0.3` (commit `fd0c993`, đã push lên git công ty ngày 06/12/2026); nhánh tạm `mvp-lobby` đã gộp vào. Chưa gộp vào `master`.
-- Gói cho Codex vẽ UI: `Docs/MVP-v0.5/UI-Art-Brief/`. Codex chạy ở máy khác, không có trên máy này: mỗi lần gửi thì đóng gói tự đủ vào `Cozy Wash - BuildBuildsGoi-Codex-UI-<ngày>` kèm zip (lần đầu 06/12/2026).
-- Chủ dự án đã trả lời phần C ngày 06/12/2026 (phần F của phiếu) rồi bảo tạm dừng: các việc theo câu trả lời (95%, banner màn chăm sóc, tiếng Anh toàn bộ, chia thang xu cho 100 và viết `10.1k`, chỉ số no/minh mẫn từng thú, khoá bậc đồ theo cấp Tiệm) **chưa làm**, chờ chủ dự án bảo tiếp tục.
-- Chưa làm: model Blender (máy chưa cài Blender), APK/AAB, kiểm trên Galaxy A50, làm lại màn kết quả (chủ dự án nói để sau).
+- Gói cho Codex vẽ UI: `Docs/MVP-v0.5/UI-Art-Brief/`. Codex chạy ở máy khác, không có trên máy này: mỗi lần gửi thì đóng gói tự đủ vào `Cozy Wash - Build\Builds\Goi-Codex-UI-<ngày>` kèm zip (lần đầu 06/12/2026).
+- Chủ dự án đã trả lời phần C ngày 06/12/2026 (phần F của phiếu). Các việc theo câu trả lời đã làm xong tối 06/12, xem mục dưới.
+- Chưa làm: APK/AAB, kiểm trên Galaxy A50, làm lại màn kết quả (chủ dự án nói để sau), shop bán đồ ăn cho thú, phương án tăng trưởng (chờ chủ dự án chọn A/B/C).
+
+## MVP v0.5, bản tối 06/12/2026 (9 thú, farm Blender, UI mới; chờ chủ dự án xem)
+
+- Kết quả đầy đủ: phần G của `Docs/MVP-v0.5/Phe-duyet-v0.5.md`. Đặc tả bổ sung: `Phieu-bo-sung-06-12.md` (MĐ-135…152). Lời chủ dự án: `Tra-loi-06-12-2026.md`.
+- Game còn đúng 9 thú theo bộ model chính thức: Oink (lợn, level 1), Taro (capybara), Pebble (tê giác), Acorn (wombat), Rice (lừa), Biscuit (corgi), Clover (chuột lang), Maple (mèo), Cotton (cừu). Tắm bằng anim Idle, lắc đầu khi bị xịt nước (Utroll tự làm anim trong Blender).
+- Farm dựng từ 42 model Blender; UI vẽ bằng bộ 161 sprite của Codex; thang xu chia 100; ngưỡng 95% kèm gợi ý chỗ sót; banner ở màn chăm sóc; toàn bộ chữ tiếng Anh; bậc đồ khoá theo cấp Tiệm; chỉ số no và minh mẫn theo từng thú.
+- Mở bản demo: `Cozy Wash - Build\Builds\Windows-v05\Choi-MVP.cmd`. Tệp nén: `Builds\CozyPetWash-Windows-v05-2026-12-07.zip`. Bốn cặp so sánh với ảnh đã duyệt: `Builds\QA-v05\compare`; ảnh mọi màn: `Builds\QA-v05\captures`.
+- Mã: nhánh `oink-v0.3`, commit `e409f9e`, hơn `origin/oink-v0.3` 27 commit, **chưa push** (chủ dự án nói sẽ tự push). Nhánh `pets-9` và `farm-3d` đã gộp, worktree tạm đã gỡ.
+- Blender portable 5.3.0 ở `D:\TrungNN\Blender` (chủ dự án cho tải ngày 06/12). Nguồn farm ở `cozy-farm\`, script chuẩn hoá thú ở `cozy-pets\`. Chạy không giao diện: `blender.exe -b --factory-startup -P <script>`. Phiên này không có Blender MCP.
+- Utroll tự quyết khi chủ dự án bảo không cần chờ duyệt (liệt kê ở phần G): gợi ý chỗ sót MĐ-150, giá cho 9 thú nhân 0,85 (MĐ-152, Designer chưa soát), ảnh đại diện 3D tạm cho 5 loài, vài lựa chọn ở farm và UI.
+- Còn chờ chủ dự án: phương án tăng trưởng (câu 3), banner "200 dps" (câu 6), trần video (câu 10), nút thông tin (câu 16), duyệt các mục Utroll tự quyết. Cần Codex vẽ thêm 5 avatar và vài nền màu (mục 8 của `UI-Art-Brief/README-CODEX.md`).
 
 ## Quy tắc git chủ dự án dặn ngày 05/12/2026
 
