@@ -52,7 +52,8 @@ Cozy Pet Wash. Chủ mang thú đến gửi ở trại. Người chơi nghe yêu
 - Có gì: 11 ca chơi theo cách của Ủn với HUD mới; farm lobby 3D kéo ngang (Tiệm 4 cấp, 3 khu, 12 ô decor, thú tự đi); tab Shop – House – Upgrade; 6 đồ × 10 cấp; quà Daily và Welcome Week; nút video cho thưởng ngay; không lưu bước giữa ca.
 - Mở bản demo: `Cozy Wash - Build\Builds\Windows\Choi-MVP.cmd`.
 - Mã nằm trọn trên nhánh `oink-v0.3` (commit `fd0c993`, đã push lên git công ty ngày 06/12/2026); nhánh tạm `mvp-lobby` đã gộp vào. Chưa gộp vào `master`.
-- Gói cho Codex vẽ UI: `Docs/MVP-v0.5/UI-Art-Brief/`. Chỉ vẽ sau khi chủ dự án duyệt vị trí UI.
+- Gói cho Codex vẽ UI: `Docs/MVP-v0.5/UI-Art-Brief/`. Codex chạy ở máy khác, không có trên máy này: mỗi lần gửi thì đóng gói tự đủ vào `Cozy Wash - BuildBuildsGoi-Codex-UI-<ngày>` kèm zip (lần đầu 06/12/2026).
+- Chủ dự án đã trả lời phần C ngày 06/12/2026 (phần F của phiếu) rồi bảo tạm dừng: các việc theo câu trả lời (95%, banner màn chăm sóc, tiếng Anh toàn bộ, chia thang xu cho 100 và viết `10.1k`, chỉ số no/minh mẫn từng thú, khoá bậc đồ theo cấp Tiệm) **chưa làm**, chờ chủ dự án bảo tiếp tục.
 - Chưa làm: model Blender (máy chưa cài Blender), APK/AAB, kiểm trên Galaxy A50, làm lại màn kết quả (chủ dự án nói để sau).
 
 ## Quy tắc git chủ dự án dặn ngày 05/12/2026

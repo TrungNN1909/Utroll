@@ -144,3 +144,14 @@ Chủ dự án gửi ảnh lobby (đã chơi tới level 5) và bảo: nút Play
 - Cửa sổ game của chủ dự án đang mở nên build sang `Builds\Windows-next`. `--farm-audit` trên bản đó: 44 ảnh, 0 FAIL; ảnh lobby cho thấy đúng vị trí mới. FlowChecks PASS 3753.
 - Ảnh và JSON lobby trong `UI-Art-Brief` đã chụp lại.
 - Project: commit trên `oink-v0.3`, đã push lên git công ty.
+
+### 06/12/2026 · Chủ dự án trả lời phần C của phiếu v0.5; đóng gói gửi Codex
+
+Chủ dự án trả lời 18 câu hỏi và chỉ đạo thêm về thang xu. Nguyên văn ở `Docs/MVP-v0.5/Tra-loi-06-12-2026.md`; cách hiểu và việc phải làm ở phần F của `Phe-duyet-v0.5.md`.
+
+- Đã quyết: dùng 11 thú đang có; giữ sức chứa theo khu nhưng **khôi phục chỉ số no và minh mẫn cho từng thú**, có danh sách thú; ngưỡng tự hoàn thành **95%**; subscription theo Designer; bánh răng sát phải; có banner ở màn chăm sóc; khoá bậc đồ theo cấp Tiệm; **toàn bộ game tiếng Anh**; vòi và máy sấy sang 2D khi có art.
+- Thang xu: chia mọi số cho 100 (về vài chục, vài trăm); từ 10.000 viết gọn `10.1k`.
+- Còn mở: phương án tăng trưởng (chủ dự án lo chơi 12 giờ là đủ thú, đang nghĩ mở số thú tối đa theo level, bản phát hành khoảng 50 level; hỏi Utroll sáng kiến); banner "200 dps" cần hỏi lại; câu trần video chủ dự án chưa hiểu; nút "thông tin" chưa trả lời.
+- Chủ dự án bảo **tạm dừng** trước khi Utroll kịp giao Designer và Builder: chưa sửa mã nào theo các câu trả lời trên.
+- **Codex không chạy trên máy này mà ở máy khác.** Utroll đóng gói tự đủ để chủ dự án gửi đi: `Cozy Wash - Build\Builds\Goi-Codex-UI-2026-12-06` và tệp `.zip` cùng tên (117 tệp, 10,2 MB): `README-CODEX.md`, ảnh lobby và màn chơi, hai tệp JSON toạ độ, `current-art/` (ảnh UI tạm), `tai-lieu/` (hai GDD UI), `art-out/` trống. README có mục 2.1 liệt kê thay đổi đã quyết nhưng chưa có trong ảnh chụp.
+- Project: commit `f50a5f3` (chỉ tài liệu) trên `oink-v0.3`, đã push lên git công ty.
