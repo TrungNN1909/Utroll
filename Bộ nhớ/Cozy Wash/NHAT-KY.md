@@ -135,3 +135,12 @@ Bài học cho Utroll:
 - Kịch bản tự chơi biết chỗ sót nên luôn qua bước; tay người thì không. Ngưỡng hoàn thành phải thử bằng tay với kiểu quét "ngốc" (quét hai mặt bên) trước khi tin số của Builder.
 - Khi hai Builder chạy song song, đừng mượn chuột chơi thử: cửa sổ kiểm thử của Builder giành focus và game tự tạm dừng. Chờ mọi Builder nghỉ rồi mới chơi.
 - Brief cho Builder mới phải tự đủ (nhánh, commit, việc đã xong, việc còn lại), vì Builder cũ có thể hết ngữ cảnh giữa chừng.
+
+### 06/12/2026 · Chủ dự án xem bản MVP v0.5: đổi chỗ nút Play
+
+Chủ dự án gửi ảnh lobby (đã chơi tới level 5) và bảo: nút Play sang phải, thông tin pet sang trái.
+
+- Sửa `HouseBar` trong `SalonHudLobby.cs`; ghi vào MĐ-99, đóng câu hỏi C8 của phiếu v0.5 (C2 của tệp lobby).
+- Cửa sổ game của chủ dự án đang mở nên build sang `Builds\Windows-next`. `--farm-audit` trên bản đó: 44 ảnh, 0 FAIL; ảnh lobby cho thấy đúng vị trí mới. FlowChecks PASS 3753.
+- Ảnh và JSON lobby trong `UI-Art-Brief` đã chụp lại.
+- Project: commit trên `oink-v0.3`, đã push lên git công ty.
