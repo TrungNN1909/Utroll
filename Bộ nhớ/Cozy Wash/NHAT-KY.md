@@ -241,3 +241,24 @@ Bài học cho Utroll:
 - Câu "như cũ" có thể rút lại hoặc không rút lại lời trước đó. Hỏi lại bằng một câu hai lựa chọn thì chủ dự án trả lời trong vài giây; đoán sai thì mất một vòng Builder.
 - Luật chơi mới nghe đơn giản ("chỉ rửa chỗ trúng") có thể làm mất những trợ giúp ngầm của luật cũ (nước chảy xuống, đường rơi trúng mép thân). Giao Builder đo tiến độ và thời gian ca ngay trong vòng đầu, đừng chờ tới lúc chơi thử.
 - Bản thử style trong game cần hai cờ tách rời (hình và camera) và ba tệp mở cạnh nhau; chủ dự án so được ngay mà bản chính không đổi.
+
+### 07–08/12/2026 (đêm) · MVP v0.6: farm nhìn chéo hai bên đường, tia nước kiểu v0.5, sửa UI
+
+Chủ dự án xem bản thử style thứ hai trong game rồi chọn: "tôi rất ưng đồ họa và kiểu di chuyển chéo này", kèm yêu cầu xếp farm hai bên đường, thêm ô Coming soon, đường có ngã rẽ, decor hợp góc nhìn chéo. Tối cùng ngày, khi nhìn các lượt chạy thử của sub-agent trên máy, anh nói tia nước mới "ngắn và không còn được như v05" và dặn làm liên tục qua đêm, sáng 08/12 quay lại chơi thử. Lời 8 và 9 ở `Docs/MVP-v0.6/Chi-dao-07-12-2026.md`.
+
+- **Farm chéo đã vào `oink-v0.3` và là mặc định:** đặc tả `Docs/MVP-v0.6/GDD-Farm-Iso-v0.6-DRAFT.md` (MĐ-200…218). Đường chính dọc x với ngã tư ở cửa Tiệm, hai ngã ba, một góc rẽ cuối đường; phía sau đường có Tiệm, CS-1, Khu 3 Sun Lawn, CS-3; phía trước có Khu 1 Pet Pen, Khu 2 Playground, CS-2. Chủ dự án trả lời "Được" cho việc Pet Pen sang bên kia đường. 68 model và 9 texture (4 atlas 2048) dựng bằng Blender ở `D:\TrungNN\Blender\cozy-farm\style-iso\`; toạ độ trong game ở `Assets/Salon/Resources/FarmModelsIso/farm-iso-layout.txt` (FlowChecks đọc cùng tệp). Camera cũ còn sau cờ QA `--farm-cam old`. Style "phồng" dừng.
+- **Tia nước:** vòng hai (đĩa rửa trên màn, tia thẳng ngắn) bị chủ dự án chê; vòng ba lấy lại hình và độ bám tay của v0.5 (đo được giống hệt), vẫn chỉ rửa chỗ trúng, đích ra xa thú thì tắt nước và ngửa vòi, vòng bắn toé hơn, tia to dần theo cấp (×1,7 ở cấp 10). GDD mục 13.3 (MĐ-219…222). Chủ dự án chấp nhận mức dừng 97% khi không xoay thú.
+- **UI:** vòng sửa nâng số màn khớp ảnh duyệt từ 61 lên 85 trên 114. Chữ HUD "đen đặc" là do IMGUI trong project linear vẽ giá trị linear của màu; sửa xong đo đúng `#442C36`. Vòng nét đứt của Codex bị thay bằng tệp tự sinh (`Tools/UiPack/make-rest-ring.py`). Nền màn chăm sóc sang hồng tím.
+- **Hai vòng chờ mồ côi** của Builder bọt/Sway treo hơn 7 tiếng (chờ một tệp kết quả không bao giờ được ghi); chủ dự án hỏi, Utroll lần ra và dừng.
+- **Còn mở:** thời gian ca ở cấp đồ 1 vượt trần MĐ-167 trong phép đo naive, do các bước đồ chạm (dầu gội, bọt biển, khăn) dừng ở 83–93%; tên Tiệm người chơi đặt chưa hiện trên biển (đang sửa); 6 màn UI chờ chủ dự án quyết; Codex cần vẽ 10 icon vòi đầu nhọn, 5 chân dung, hình cửa hàng.
+- **Đã kiểm trên nhánh farm (Builder):** FlowChecks PASS (9232), farm audit 0 FAIL, popup 0 FAIL, tutorial 70/70, 9 ca tự động + chơi lại đúng tiền công, 72–80 draw call lobby. Bản ghép đủ mọi nhánh: Utroll tự chạy FlowChecks PASS; các bài còn lại đang chạy khi ghi dòng này.
+- Project: nhánh `oink-v0.3`, commit `bfb6d26`, chưa push.
+
+Bài học cho Utroll:
+
+- Chủ dự án nhìn thấy cửa sổ game của mọi lượt kiểm tự động. Bài 9 ca (một tiếng) mà nhánh nào cũng chạy thì máy anh ấy bị chiếm cả ngày: chỉ chạy bài dài một lần trên bản ghép, các nhánh chạy bài ngắn.
+- Sub-agent để lại vòng `while` chờ tệp không có điểm dừng. Dặn mọi lệnh chờ phải có thời hạn, và cuối phiên soát danh sách tác vụ nền còn sống.
+- Scratchpad dùng chung giữa các sub-agent: hai phiên đã ghi đè script của nhau. Mỗi agent một tiền tố tên tệp riêng.
+- Khi đặc tả một luật mới thay cho thứ chủ dự án đang thấy ổn (tia nước v0.5), ghi rõ phần nào của cái cũ phải giữ (hình, độ dài, độ bám tay) và bắt đo so với bản cũ. Utroll chỉ tả luật rửa nên Builder làm một tia khác hẳn.
+- Bản thử nên đưa vào game sớm: ảnh Blender được khen vừa phải, ảnh trong game mới khiến chủ dự án quyết ngay.
+- Màu trong IMGUI của project linear phải kiểm bằng cách đo điểm ảnh trên ảnh chụp, không tin mã màu trong code.
