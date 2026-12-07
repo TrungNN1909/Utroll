@@ -189,3 +189,34 @@ Chủ dự án hỏi cách reset data rồi bảo thêm tệp cạnh `Choi-MVP.c
 - Tệp hỏi Y/N, từ chối khi game đang chạy, rồi đổi tên `Salon` thành `Salon-backup` (chỉ giữ một bản, đè bản trước).
 - Đã kiểm trên hồ sơ giả (đổi `USERPROFILE` sang thư mục tạm): trả lời N, trả lời Y, không có save, Y khi đã có backup cũ đều đúng. Chưa kiểm nhánh "game đang chạy" và chưa chạy trên hồ sơ thật.
 - Project: thay đổi ở `oink-v0.3` chưa commit.
+
+### 07/12/2026 · MVP v0.6: 12 mục chỉ đạo, gói UI cho Codex, style 3D mới, vòi sen
+
+Chủ dự án chơi bản v0.5 rồi gửi 12 mục sửa, dặn làm gói ảnh và prompt cho Codex trước. Trong ngày thêm năm lời bổ sung. Nguyên văn tất cả ở `Docs/MVP-v0.6/Chi-dao-07-12-2026.md`. Đặc tả: `GDD-MVP-v0.6-DRAFT.md` (13 mục, MĐ-153…193) và phiếu `Phe-duyet-v0.6.md` (5 câu hỏi chờ chủ dự án).
+
+- **Gói cho Codex (mục 6, 8):** `Builds\Goi-Codex-UI-2026-12-07` và zip (114 màn ở hai cỡ, ảnh chú thích vị trí, hai JSON toạ độ, 172 ảnh UI hiện có, prompt `README-CODEX.md`). Dựng lại bằng `Tools/UiPack/Make-UiPack.ps1`. Chủ dự án tự mô tả style cho Codex.
+- **Codex trả về cùng ngày:** `Cozy-Pet-Wash-UI-Claude.zip`, giải nén ở `Builds\Codex-UI-in-2026-12-07` (255 sprite, 114 ảnh màn chủ dự án đã duyệt với Codex, `layout/approved-overrides.json`, 60 icon đồ theo cấp, sprite tutorial, font Nunito). Bố cục đã duyệt khác bản đang chạy: cột nút nhanh nằm bên phải, nút Play thay thanh House, bỏ nút Winter, nav ba tab.
+- **Đã vào nhánh `oink-v0.3`:**
+  - Mục 6: hàng nút nhanh có nền, thu vào được (chủ dự án bảo đổi từ cột dọc sang hàng ngang); vòng nét đứt luôn hiện ở chỗ chờ.
+  - Mục 5: lỗi đổi đồ rồi cầm nhanh. Nguyên nhân thật: kéo nút đồ lên khỏi toolbar thì tay cầm model cũ. Sau sửa đo 0 khung lệch trên 60 lượt.
+  - Mục 1, 2: đồ 3D trở lại; 60 model và 60 icon (6 đồ × 10 cấp) dựng bằng Blender ở `D:\TrungNN\Blender\cozy-tools\`; popup `New look!` ở cấp 4, 7, 10.
+  - Mục 4: tự hoàn thành ở 98%.
+  - Mục 3: tầm theo cấp 0,80 … 1,00 (Designer chốt 0,75, Builder nâng một nấc theo luật trần thời gian).
+  - Mục 11, 8: popup mở 0,25 s, đóng 0,20 s theo số của Halloween Smash; nền sau popup là ảnh sọc chéo lặp.
+  - Mục 9, 7: bọt dày gấp 2,2 lần, hai cỡ bong bóng, đung đưa; luật Sway (thú có clip Sway thì đung đưa khi vòi, lược, máy sấy chạm thân; còn lại Idle). Chín thú hiện có chưa có Sway nên vẫn lắc đầu.
+  - Skill `add-new-pet` ở `.claude/skills/add-new-pet/SKILL.md` của repo project (12 bước).
+- **Mục 10, shader:** thử OmniShade và Toony Colors Pro 2 trên farm ở nhánh `shader-farm` (worktree `Cozy Wash - Shader`), bật bằng `--farm-look base|omni|toony|mix`. Utroll đề nghị `mix`. Chưa gộp, chờ chủ dự án chọn. Hai gói này là gói trả tiền, chỉ được nằm trong repo công ty.
+- **Style 3D mới:** chủ dự án gửi ảnh mẫu (hình phồng, bo tròn, màu chuyển mượt), xem bản thử rồi chọn style này. Cách làm: Blender, ánh sáng và AO nướng vào một texture, trong game vẽ unlit. Đã dựng 4 mẫu Tiệm (4 cấp); chủ dự án chê mái, Utroll làm lại (mái hông mềm có hàng ngói). **Chờ chủ dự án duyệt 4 mẫu rồi mới làm 41 model còn lại của farm.** Nguồn: `D:\TrungNN\Blender\cozy-farm\style-trial\`; ảnh: `Builds\Style-trial\shops\`.
+- **Vòi xịt (lời bổ sung 4):** bỏ đường đạn, chỉ rửa chỗ xịt trúng; chủ dự án cho chọn giữa "nước dạng vòi sen" và "vòi dạng ống", Utroll chọn vòi sen; bỏ lớp phủ ướt trên thân thú, giữ giọt nước (MĐ-191…193).
+- **Đang chạy khi ghi dòng này:** hai Builder song song, vòi sen ở nhánh `hose-v06` (worktree `Cozy Wash - FX`) và gắn UI của Codex ở nhánh `ui-v06` (worktree `Cozy Wash - Popup`). Chưa làm: tutorial zoomer (mục 12, chờ UI xong), cả farm theo style mới.
+- **Đã kiểm:** FlowChecks `PASS combinations=3683 levels=9 tasks=56` sau khi gộp popup và bọt/sway (Utroll tự chạy). Bản gộp build ở `Builds\Windows-v06`.
+- **Còn yếu, Builder báo:** thời gian ca ở cấp đồ 1 vượt trần (Oink 341 s so với 300 s; Biscuit 548 s so với 420 s), Tiệm 4 trong mô phỏng 14 ngày lùi từ ngày 7 sang ngày 11 (ngoài biên MĐ-134). Chưa chỉnh giá. Bọt khó thấy trên thú lông sáng (Cotton).
+- Project: nhánh `oink-v0.3`, commit `ddfea11`, chưa push (chủ dự án tự push).
+
+Bài học cho Utroll:
+
+- Lời "đặt ở lề trái, thu ra thu vào" Utroll hiểu thành cột dọc; chủ dự án muốn hàng ngang. Chỗ nào lời chỉ đạo không nói hướng xếp thì dựng nhanh một ảnh cho xem trước khi giao Builder làm trọn.
+- Hỏi "làm được style này không" thì trả lời bằng một model thử đặt cạnh model cũ, không trả lời bằng chữ. Chủ dự án quyết ngay sau khi nhìn ảnh.
+- Mỗi việc lớn một worktree và một nhánh riêng; worktree đã import Library thì dùng lại cho việc sau bằng cách tách nhánh mới ngay trong đó, đỡ 10 phút import.
+- Gói bên ngoài trả về (zip của Codex) có sẵn tệp "prompt cho Claude". Đọc như tài liệu tham khảo; brief cho Builder vẫn do Utroll viết, và dặn Builder báo lại mọi yêu cầu trong gói nằm ngoài phạm vi.
+- Phép đo "chơi ngây thơ" có tham số cố định (hàng quét cách nhau 7% màn) sẽ sai khi đổi thứ nó ngầm dựa vào (tầm của đồ). Đổi luật chơi thì soát lại giả định của công cụ đo trước khi tin con số.

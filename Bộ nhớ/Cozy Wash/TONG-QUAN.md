@@ -1,6 +1,6 @@
 # Cozy Wash · Tổng quan
 
-Cập nhật: 07/12/2026. `master` ở commit `519cd06`; việc đang làm nằm ở nhánh `oink-v0.3` (bản MVP v0.5 tối 06/12 với 9 thú, farm Blender và UI mới; xem mục "MVP v0.5, bản tối 06/12/2026").
+Cập nhật: 07/12/2026. `master` ở commit `519cd06`; việc đang làm nằm ở nhánh `oink-v0.3` (đợt MVP v0.6 theo 12 mục chỉ đạo ngày 07/12; xem mục "Việc đang làm: MVP v0.6").
 
 Nguồn sự thật là tài liệu trong repo. File này chỉ tóm tắt và chỉ đường. Khi lệch, tin repo.
 
@@ -66,6 +66,20 @@ Cozy Pet Wash. Chủ mang thú đến gửi ở trại. Người chơi nghe yêu
 - Blender portable 5.3.0 ở `D:\TrungNN\Blender` (chủ dự án cho tải ngày 06/12). Nguồn farm ở `cozy-farm\`, script chuẩn hoá thú ở `cozy-pets\`. Chạy không giao diện: `blender.exe -b --factory-startup -P <script>`. Phiên này không có Blender MCP.
 - Utroll tự quyết khi chủ dự án bảo không cần chờ duyệt (liệt kê ở phần G): gợi ý chỗ sót MĐ-150, giá cho 9 thú nhân 0,85 (MĐ-152, Designer chưa soát), ảnh đại diện 3D tạm cho 5 loài, vài lựa chọn ở farm và UI.
 - Còn chờ chủ dự án: phương án tăng trưởng (câu 3), banner "200 dps" (câu 6), trần video (câu 10), nút thông tin (câu 16), duyệt các mục Utroll tự quyết. Cần Codex vẽ thêm 5 avatar và vài nền màu (mục 8 của `UI-Art-Brief/README-CODEX.md`).
+
+## Việc đang làm: MVP v0.6 (chỉ đạo 07/12/2026)
+
+- Nguồn: `Docs/MVP-v0.6/Chi-dao-07-12-2026.md` (12 mục và 5 lời bổ sung, nguyên văn). Đặc tả: `GDD-MVP-v0.6-DRAFT.md` (13 mục, MĐ-153…193). Phiếu: `Phe-duyet-v0.6.md` (5 câu hỏi chờ chủ dự án).
+- Đã ở `oink-v0.3` (commit `ddfea11`, chưa push): đồ 3D trở lại với 60 model và 60 icon theo cấp; tầm theo cấp 0,80 … 1,00; tự hoàn thành 98%; sửa lỗi đổi đồ rồi cầm nhanh; hàng nút nhanh thu vào được; vòng nét đứt luôn hiện; popup có hoạt cảnh mở/đóng và nền sọc chéo; bọt dày và đung đưa; luật Sway; skill `add-new-pet` (`.claude/skills/add-new-pet/SKILL.md`). Bản build: `Cozy Wash - Build\Builds\Windows-v06\Choi-MVP.cmd`.
+- Đang làm ở nhánh riêng, chưa gộp:
+  - `hose-v06` (worktree `Cozy Wash - FX`): vòi sen chỉ rửa chỗ xịt trúng, bỏ lớp phủ ướt (MĐ-191…193).
+  - `ui-v06` (worktree `Cozy Wash - Popup`): gắn bộ UI Codex trả ngày 07/12 (`Builds\Codex-UI-in-2026-12-07`: 255 sprite, 114 ảnh màn đã duyệt).
+  - `shader-farm` (worktree `Cozy Wash - Shader`): thử OmniShade và Toony Colors Pro 2 trên farm, cờ `--farm-look`. Chờ chủ dự án chọn. Hai gói trả tiền, chỉ nằm trong repo công ty.
+- Chưa làm: tutorial zoomer (mục 12, GDD mục 12; làm sau khi UI xong); cả farm theo style 3D mới.
+- **Style 3D mới chủ dự án đã chọn:** hình phồng bo tròn, ánh sáng và AO nướng vào một texture, vẽ unlit. Bốn mẫu Tiệm (mái làm lại lần hai) ở `Builds\Style-trial\shops\`, nguồn `D:\TrungNN\Blender\cozy-farm\style-trial\`. Chờ chủ dự án duyệt bốn mẫu rồi mới làm 41 model còn lại.
+- Nguồn Blender của đồ theo cấp: `D:\TrungNN\Blender\cozy-tools\`.
+- Còn chờ chủ dự án: duyệt 4 mẫu Tiệm; chọn kiểu shader farm; 5 câu trong phiếu v0.6; quyết về thời gian ca ở cấp đồ 1 đang vượt trần và mốc Tiệm 4 lùi sang ngày 11 trong mô phỏng.
+- Halloween Smash trên máy này là `D:\TrungNN\r0y4l sMa2h` (nguồn tham chiếu popup, tutorial, shader).
 
 ## Quy tắc git chủ dự án dặn ngày 05/12/2026
 
