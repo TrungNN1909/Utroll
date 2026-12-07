@@ -179,3 +179,13 @@ Bài học cho Utroll:
 - Trong phiên này không gọi được sub-agent theo tên `unity-builder` hay `game-designer`; dùng loại `general-purpose` với model opus và bảo nó đọc tệp vai trò trong `.claude/agents/`.
 - Git Bash trên máy này tự đổi đối số trông giống đường dẫn Windows (`D:...`, dấu `\`) trước khi tới perl. Sửa tài liệu có đường dẫn thì viết lệnh vào tệp script rồi chạy tệp đó.
 - Gộp nhánh xong mà hai bên cùng đổi "số lượng" của một thứ (11 thành 9 thú) thì xung đột chữ chỉ là phần nhỏ; phải chạy lại phép kiểm ngay sau khi gộp và dành riêng một lượt khớp nối.
+
+### 07/12/2026 · Tệp Reset-Data.cmd để xoá dữ liệu chơi trên Windows
+
+Chủ dự án hỏi cách reset data rồi bảo thêm tệp cạnh `Choi-MVP.cmd`.
+
+- Dữ liệu chơi bản Windows chỉ nằm ở `%USERPROFILE%\AppData\LocalLow\Utroll\Cozy Pet Wash\Salon` (game không dùng PlayerPrefs).
+- Thêm `Tools/Windows/Reset-Data.cmd`; `Build.ps1` chép nó vào thư mục build cùng `Choi-MVP.cmd`. Đã chép tay vào `Builds\Windows-v05`.
+- Tệp hỏi Y/N, từ chối khi game đang chạy, rồi đổi tên `Salon` thành `Salon-backup` (chỉ giữ một bản, đè bản trước).
+- Đã kiểm trên hồ sơ giả (đổi `USERPROFILE` sang thư mục tạm): trả lời N, trả lời Y, không có save, Y khi đã có backup cũ đều đúng. Chưa kiểm nhánh "game đang chạy" và chưa chạy trên hồ sơ thật.
+- Project: thay đổi ở `oink-v0.3` chưa commit.
