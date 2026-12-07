@@ -262,3 +262,13 @@ Bài học cho Utroll:
 - Khi đặc tả một luật mới thay cho thứ chủ dự án đang thấy ổn (tia nước v0.5), ghi rõ phần nào của cái cũ phải giữ (hình, độ dài, độ bám tay) và bắt đo so với bản cũ. Utroll chỉ tả luật rửa nên Builder làm một tia khác hẳn.
 - Bản thử nên đưa vào game sớm: ảnh Blender được khen vừa phải, ảnh trong game mới khiến chủ dự án quyết ngay.
 - Màu trong IMGUI của project linear phải kiểm bằng cách đo điểm ảnh trên ảnh chụp, không tin mã màu trong code.
+
+### 08/12/2026 (rạng sáng) · Bản ghép MVP v0.6 xong
+
+- Mọi nhánh của đợt v0.6 đã gộp vào `oink-v0.3` (commit `6bb457d`, hơn remote 101 commit, chưa push): `popup-v06`, `fx-v06`, `ui-v06`, `tutorial-v06`, `hose-v06` (ba vòng), `ui-polish-v06`, `style-iso` (hai vòng). Chưa gộp: `shader-farm`.
+- Bản chơi: `Cozy Wash - Build\Builds\Windows-v06\Choi-MVP.cmd`; tệp nén `Builds\CozyPetWash-Windows-v06-2026-12-08.zip`.
+- Phiếu kết quả cho chủ dự án: `Docs/MVP-v0.6/Ket-qua-v0.6-08-12-2026.md` (có gì, đã kiểm gì, chưa kiểm gì, nên bấm thử gì trước, chỗ yếu, việc chờ anh quyết). `PROJECT-STATE.md` đã thêm mục v0.6.
+- Vòng chỉnh farm cuối: tên Tiệm người chơi đặt hiện lại trên biển; ô Carrot Patch, máng nước và cổng Pet Pen dời để đạt ở 9:16; ô decor trống có dấu "+" và giá đọc được; rải 21 cụm thấp. Toạ độ đã đổi ghi ở mục 14 của `GDD-Farm-Iso-v0.6-DRAFT.md`.
+- **Utroll tự chạy trên bản cuối:** FlowChecks PASS (9232); farm audit 52 ảnh 0 FAIL; popup 0 FAIL; đổi đồ 50 lượt 0 lệch; tutorial 77 phép kiểm 0 FAIL. Bài 9 ca + chơi lại chạy trên bản ghép ngay trước vòng chỉnh farm: 10/10 đúng tiền công, Oink 288 s, rửa bùn 18–25 s mỗi ca.
+- **Chưa kiểm:** chưa ai chơi bằng chuột thật; âm thanh cutscene; máy thật; hồ sơ v0.5 thật với farm mới.
+- Chủ dự án sẽ chơi thử sáng 08/12 và chỉnh tiếp.
