@@ -69,7 +69,7 @@ Cozy Pet Wash. Chủ mang thú đến gửi ở trại. Người chơi nghe yêu
 
 ## Việc đang làm: MVP v0.6 (chỉ đạo 07/12/2026)
 
-- Nguồn: `Docs/MVP-v0.6/Chi-dao-07-12-2026.md` (12 mục và 5 lời bổ sung, nguyên văn). Đặc tả: `GDD-MVP-v0.6-DRAFT.md` (13 mục, MĐ-153…193). Phiếu: `Phe-duyet-v0.6.md` (5 câu hỏi chờ chủ dự án).
+- Nguồn: `Docs/MVP-v0.6/Chi-dao-07-12-2026.md` (12 mục và 7 lời bổ sung, nguyên văn). Đặc tả: `GDD-MVP-v0.6-DRAFT.md` (14 mục, MĐ-153…199). Phiếu: `Phe-duyet-v0.6.md` (5 câu hỏi chờ chủ dự án).
 - Đã ở `oink-v0.3` (commit `f152ab9`, chưa push): đồ 3D theo cấp (60 model, 60 icon); tầm theo cấp 0,80 … 1,00; tự hoàn thành 98%; sửa lỗi đổi đồ rồi cầm nhanh; popup có hoạt cảnh và nền sọc chéo; bọt dày và đung đưa; luật Sway; **bộ UI của Codex** (255 sprite, bố cục theo 114 ảnh đã duyệt, GDD mục 14); **tutorial lần đầu** (GDD mục 12; hồ sơ cũ không thấy, chạy `Reset-Data.cmd` để xem); skill `add-new-pet`. Bản build: `Cozy Wash - Build\Builds\Windows-v06\Choi-MVP.cmd`.
 - Đang làm ở nhánh riêng, chưa gộp:
   - `hose-v06` (worktree `Cozy Wash - FX`): vòi đầu nhọn, một tia, chỉ rửa chỗ trúng, bỏ lớp phủ ướt (MĐ-191, 193, 194; MĐ-192 vòi sen đã bỏ). Vòng hai đang sửa vì rửa bùn dừng ở 84–87% và ca quá dài.
