@@ -220,3 +220,24 @@ Bài học cho Utroll:
 - Mỗi việc lớn một worktree và một nhánh riêng; worktree đã import Library thì dùng lại cho việc sau bằng cách tách nhánh mới ngay trong đó, đỡ 10 phút import.
 - Gói bên ngoài trả về (zip của Codex) có sẵn tệp "prompt cho Claude". Đọc như tài liệu tham khảo; brief cho Builder vẫn do Utroll viết, và dặn Builder báo lại mọi yêu cầu trong gói nằm ngoài phạm vi.
 - Phép đo "chơi ngây thơ" có tham số cố định (hàng quét cách nhau 7% màn) sẽ sai khi đổi thứ nó ngầm dựa vào (tầm của đồ). Đổi luật chơi thì soát lại giả định của công cụ đo trước khi tin con số.
+
+### 07/12/2026 (chiều và tối) · MVP v0.6 tiếp: UI Codex vào game, tutorial, vòi đầu nhọn, style 3D thứ hai
+
+Tiếp mục trên, cùng ngày. Lời chủ dự án bổ sung 5, 6, 7 đã chép vào `Docs/MVP-v0.6/Chi-dao-07-12-2026.md`.
+
+- **Gộp vào `oink-v0.3`:** popup và bọt/sway (không xung đột), bộ UI của Codex (`ui-v06`), tutorial (`tutorial-v06`). Bản build: `Builds\Windows-v06`.
+- **UI Codex:** 255 sprite đã nhập; 61 / 114 màn khớp ảnh chủ dự án duyệt, 40 màn khớp UI nhưng cảnh 3D khác ảnh, 13 màn còn lệch UI (`Builds\UI-v06-compare\KHAC-BIET.md`). Bố cục theo ảnh duyệt thay MĐ-172: cột nút nhanh bên phải, nút Play, nav ba tab, bỏ nút Winter (popup Winter Pack mất đường vào). Vùng chạm tối thiểu hạ từ 58 u xuống 53 u. Ghi ở GDD mục 14 (MĐ-195…199).
+- **Tutorial (mục 12):** zoomer viết lại cho IMGUI, cutscene 7 s, bước T0–T6, lưu `tutorialStage` trong ledger. Dưới `--salon-qa-dir` tutorial tắt; bật bằng `--qa-tutorial`; kịch bản `--tutorial-audit` và `Tools/Windows/TutorialAudit.ps1`. Hồ sơ cũ không thấy tutorial; muốn xem phải chạy `Reset-Data.cmd`.
+- **Vòi:** chủ dự án bỏ phương án vòi sen ("sửa lại cơ chế xịt nước như cũ nhưng dùng đầu vòi nhọn"), rồi chốt "Chỉ rửa chỗ trúng" khi Utroll hỏi lại. 10 model vòi dựng lại thành đầu nhọn (MĐ-194). Nhánh `hose-v06` vòng đầu: tia ra từ mũi vòi, không còn lớp phủ ướt, nhưng bước rửa bùn dừng ở 84–87% khi quét ngang và ca dài gấp đôi (Oink cấp 1: 692 s, trần 300 s). Utroll giao vòng hai: vết rửa là một đĩa trên màn, tia dừng ở chỗ gặp thân. Chưa gộp khi ghi dòng này.
+- **Style 3D thứ hai:** chủ dự án gửi một ảnh Pinterest (cảnh nhìn chéo từ trên, bề mặt như vẽ tay) và bảo tách nhánh dựng thử, chỉ art 3D. Lát cắt farm 14 model ở `D:\TrungNN\Blender\cozy-farm\style-iso\`; đã vào game ở nhánh `style-iso` (worktree `Cozy Wash - Shader`), bật bằng `--farm-style iso` và `--farm-cam iso`, build ở `Cozy Wash - Shader\Builds\Windows-iso\` (ba tệp cmd). Chưa gộp. Chủ dự án chưa chọn giữa style này và style "phồng".
+- **Skill `add-new-pet`** đã có ở `.claude/skills/add-new-pet/SKILL.md` của repo project.
+- **Đã kiểm trên bản có UI mới (Utroll tự chạy):** farm audit 133 PASS / 0 FAIL, popup audit 0 FAIL, đổi đồ 50 lượt 0 lệch. Bài đổi đồ trước đó có 1 lượt trên 200 kéo nút không cầm được đồ; Builder chạy thêm 600 lượt không lặp lại, nghi do cửa sổ mất focus lúc đo.
+- **Chưa kiểm:** chơi tay tutorial, máy thật, 9 ca tự động trên bản có tutorial.
+- Project: nhánh `oink-v0.3`, commit `f152ab9`, chưa push.
+
+Bài học cho Utroll:
+
+- Khi chủ dự án cho hai phương án và Utroll tự chọn một, nói rõ phương án đã chọn ngay trong câu trả lời đầu. Phương án vòi sen được làm gần xong mới bị bỏ.
+- Câu "như cũ" có thể rút lại hoặc không rút lại lời trước đó. Hỏi lại bằng một câu hai lựa chọn thì chủ dự án trả lời trong vài giây; đoán sai thì mất một vòng Builder.
+- Luật chơi mới nghe đơn giản ("chỉ rửa chỗ trúng") có thể làm mất những trợ giúp ngầm của luật cũ (nước chảy xuống, đường rơi trúng mép thân). Giao Builder đo tiến độ và thời gian ca ngay trong vòng đầu, đừng chờ tới lúc chơi thử.
+- Bản thử style trong game cần hai cờ tách rời (hình và camera) và ba tệp mở cạnh nhau; chủ dự án so được ngay mà bản chính không đổi.
