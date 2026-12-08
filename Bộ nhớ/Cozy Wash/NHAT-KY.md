@@ -273,7 +273,7 @@ Bài học cho Utroll:
 - **Chưa kiểm:** chưa ai chơi bằng chuột thật; âm thanh cutscene; máy thật; hồ sơ v0.5 thật với farm mới.
 - Chủ dự án sẽ chơi thử sáng 08/12 và chỉnh tiếp.
 
-## 08/12/2026 (sáng tới chiều) · MVP v0.6: chỉnh sau buổi chơi thử của chủ dự án
+### 08/12/2026 (sáng tới chiều) · MVP v0.6: chỉnh sau buổi chơi thử của chủ dự án
 
 - Chủ dự án chơi bản ghép và giao thêm (nguyên văn ở `Docs/MVP-v0.6/Chi-dao-07-12-2026.md`, lời bổ sung 10–14): camera farm kéo được ngang đường; các bước không dùng vòi tự xong ở 92%; vòi hay mất nước, bỏ đường cong, cầm là xịt vào thú; thú to như nhau ở mọi góc nhìn; màn trang trí thêm đồ, bỏ dòng mô tả, căn chữ; một món đồ dùng cho nhiều thú để tiết kiệm; demo lại người và map cảnh khách dắt thú theo style farm.
 - Đã vào `oink-v0.3` (commit `1d4b060`, chưa push): MĐ-223 camera farm hai chiều, biên ngang hẹp theo vị trí dọc đường; MĐ-224 ngưỡng 98% cho hai bước vòi, 92% cho bước khác; MĐ-225 tia thẳng luôn bật, điểm trúng kẹp vào thân, tia không ngắn hơn 0,03 H; MĐ-226 zoom theo hình bóng thú ở từng góc; sửa chữ màn trang trí; MĐ-227…239 bộ 20 món đồ dùng chung model, tủ đồ 4 tab, sở hữu chung, quà của khách, save schema 6. Đặc tả: `GDD-MVP-v0.6-DRAFT.md` mục 16 và `GDD-DIY-v0.6-DRAFT.md`.
