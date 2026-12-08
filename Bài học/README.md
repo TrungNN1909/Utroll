@@ -6,7 +6,7 @@ Mỗi bài học là một cách làm mà chủ dự án muốn áp dụng cho m
 
 | Khi chủ dự án nói | Bài học | Trạng thái |
 | --- | --- | --- |
-| "Thêm Ads" | chưa có file | Chờ dạy: chưa biết SDK, vị trí đặt quảng cáo và quy tắc hiển thị |
+| "Thêm Ads" | [THEM-ADS.md](THEM-ADS.md) | Đã có (08/12/2026), rút từ Tesla Roadster; chưa chạy thử trên project thứ hai |
 | "Gen ảnh" | chưa có file | Chờ dạy: ý định là Utroll tự soạn prompt cho Codex, dùng Imagen và các bước a2a; chưa có quy trình chi tiết và chưa thử kết nối |
 
 ## Mẫu một bài học
