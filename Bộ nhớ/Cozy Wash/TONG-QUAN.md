@@ -4,6 +4,8 @@ Cập nhật: 08/12/2026. `master` ở commit `519cd06`; việc đang làm nằm
 
 Nguồn sự thật là tài liệu trong repo. File này chỉ tóm tắt và chỉ đường. Khi lệch, tin repo.
 
+Bản chơi thử hiện tại là **v07d** trên nhánh `oink-v0.3` (commit `b69bf5c`). Windows ở `Cozy Wash - Build/Builds/Windows-v07d`; Android ở `Cozy Wash - Build/Builds/Android/CozyPetWash-v07d.apk` (0.7.0, mã 15). Xem mục v07d ngày 08/12 trong nhật ký để đối chiếu texture và tutorial.
+
 ## Định vị
 
 | | |
