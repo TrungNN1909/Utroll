@@ -272,3 +272,14 @@ Bài học cho Utroll:
 - **Utroll tự chạy trên bản cuối:** FlowChecks PASS (9232); farm audit 52 ảnh 0 FAIL; popup 0 FAIL; đổi đồ 50 lượt 0 lệch; tutorial 77 phép kiểm 0 FAIL. Bài 9 ca + chơi lại chạy trên bản ghép ngay trước vòng chỉnh farm: 10/10 đúng tiền công, Oink 288 s, rửa bùn 18–25 s mỗi ca.
 - **Chưa kiểm:** chưa ai chơi bằng chuột thật; âm thanh cutscene; máy thật; hồ sơ v0.5 thật với farm mới.
 - Chủ dự án sẽ chơi thử sáng 08/12 và chỉnh tiếp.
+
+## 08/12/2026 (sáng tới chiều) · MVP v0.6: chỉnh sau buổi chơi thử của chủ dự án
+
+- Chủ dự án chơi bản ghép và giao thêm (nguyên văn ở `Docs/MVP-v0.6/Chi-dao-07-12-2026.md`, lời bổ sung 10–14): camera farm kéo được ngang đường; các bước không dùng vòi tự xong ở 92%; vòi hay mất nước, bỏ đường cong, cầm là xịt vào thú; thú to như nhau ở mọi góc nhìn; màn trang trí thêm đồ, bỏ dòng mô tả, căn chữ; một món đồ dùng cho nhiều thú để tiết kiệm; demo lại người và map cảnh khách dắt thú theo style farm.
+- Đã vào `oink-v0.3` (commit `1d4b060`, chưa push): MĐ-223 camera farm hai chiều, biên ngang hẹp theo vị trí dọc đường; MĐ-224 ngưỡng 98% cho hai bước vòi, 92% cho bước khác; MĐ-225 tia thẳng luôn bật, điểm trúng kẹp vào thân, tia không ngắn hơn 0,03 H; MĐ-226 zoom theo hình bóng thú ở từng góc; sửa chữ màn trang trí; MĐ-227…239 bộ 20 món đồ dùng chung model, tủ đồ 4 tab, sở hữu chung, quà của khách, save schema 6. Đặc tả: `GDD-MVP-v0.6-DRAFT.md` mục 16 và `GDD-DIY-v0.6-DRAFT.md`.
+- Nguyên nhân mất nước (Builder đo từng khung): 91% do chính luật "ra xa thú thì tắt nước" (MĐ-220) Utroll cho làm đêm trước; tia chỉ hiện 46,7% số khung cầm vòi. Sau sửa: 0 khung mất trên các lượt đo.
+- Bản chơi theo thứ tự: `Builds\Windows-v06b` (farm, vòi, 92%), `v06c` (thêm zoom), `v06d` (thêm sửa chữ và sửa tia dài 0), `v06e` (thêm 20 món đồ). Bản `Windows-v06` cũ không bị ghi đè vì chủ dự án đang mở.
+- Chưa ghép: nhánh `arrival-style-v06` (worktree `Cozy Wash - Arrival`), demo cảnh khách dắt thú dựng lại bằng farm và người Blender; chờ chủ dự án chọn khung rộng hay cận. Nguồn Blender: `D:\TrungNN\Blender\cozy-arrival\`, đồ trang trí: `D:\TrungNN\Blender\cozy-diy\`.
+- Còn yếu ở bộ đồ: kính đứng xa mặt (mèo, lừa), vòng cổ mèo hơi rộng, 9 cặp thú × món bị loại; mua hết đồ (1.800 xu) làm mốc đủ đồ nghề lùi 15 → 16 ngày, ngoài biên, chưa đổi giá. Chưa thử save thật của chủ dự án với schema 6.
+- Giữa buổi hết giới hạn 5 giờ, hai Builder bị dừng rồi chạy tiếp được bằng SendMessage. Chủ dự án dặn giảm số lần test để tiết kiệm quota (đã lưu ghi nhớ).
+- Bài học: (1) luật thêm vào theo lời chủ dự án cũng phải đo tác dụng phụ trước khi giao, luật tắt nước đã phá chính cảm giác anh muốn giữ; (2) giao nhiều Builder song song thì mỗi người kiểm gọn, một build, lấy mẫu, nếu không quota cạn giữa chừng; (3) dặn Builder dùng đường dẫn tuyệt đối, một lệnh đường dẫn tương đối đã ghi nhầm sang worktree khác; (4) việc dài thì bắt Builder commit từng mốc và ghi tệp tiến độ, nhờ vậy lúc bị dừng không mất gì.

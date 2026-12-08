@@ -69,6 +69,8 @@ Cozy Pet Wash. Chủ mang thú đến gửi ở trại. Người chơi nghe yêu
 
 ## Việc đang làm: MVP v0.6 (bản ghép 08/12/2026, chờ chủ dự án chơi thử)
 
+- **Cập nhật chiều 08/12 (sau buổi chơi thử):** bản mới nhất là `Cozy Wash - Build\Builds\Windows-v06e\Choi-MVP.cmd`, nhánh `oink-v0.3` commit `1d4b060`, chưa push. Thêm so với bản sáng: camera farm kéo hai chiều (MĐ-223), ngưỡng 92% cho bước không dùng vòi (MĐ-224), tia nước thẳng luôn bật (MĐ-225, bỏ luật tắt nước MĐ-220), zoom đều mọi góc (MĐ-226), màn trang trí bỏ dòng mô tả và căn chữ, 20 món đồ dùng chung model với tủ đồ 4 tab (MĐ-227…239, `GDD-DIY-v0.6-DRAFT.md`, save schema 6). Chưa ghép: `arrival-style-v06` (demo cảnh khách dắt thú theo style farm, worktree `Cozy Wash - Arrival`), chờ chủ dự án chọn khung rộng hay cận. Chờ quyết thêm: giá đồ trang trí (mốc đủ đồ nghề lùi 1 ngày), kính và vòng cổ còn khớp xấu. Chủ dự án dặn giảm số lần test để tiết kiệm quota.
+
 - Nguồn: `Docs/MVP-v0.6/Chi-dao-07-12-2026.md` (12 mục và 9 lời bổ sung, nguyên văn). Đặc tả: `GDD-MVP-v0.6-DRAFT.md` (14 mục, MĐ-153…199, 219…222) và `GDD-Farm-Iso-v0.6-DRAFT.md` (MĐ-200…218). **Phiếu kết quả: `Docs/MVP-v0.6/Ket-qua-v0.6-08-12-2026.md`** (đọc tệp này trước khi làm tiếp).
 - Bản chơi: `Cozy Wash - Build\Builds\Windows-v06\Choi-MVP.cmd`; tệp nén `Builds\CozyPetWash-Windows-v06-2026-12-08.zip`. Hồ sơ cũ không thấy tutorial; chạy `Reset-Data.cmd` để xem.
 - Mã: nhánh `oink-v0.3`, commit `6bb457d`, hơn remote 101 commit, **chưa push** (chủ dự án tự push). Đã gộp mọi nhánh v0.6 trừ `shader-farm` (bản thử OmniShade/Toony, không dùng nữa vì farm đã sang style vẽ tay nướng sẵn; hai gói trả tiền chỉ nằm trong repo công ty).
@@ -78,7 +80,8 @@ Cozy Pet Wash. Chủ mang thú đến gửi ở trại. Người chơi nghe yêu
 - Chưa làm: APK/AAB, kiểm trên Galaxy A50, chơi tay bằng chuột trên bản ghép.
 - Worktree hiện có: `Project` (master), `Build` (oink-v0.3), `FX` (hose-v06), `Popup` (ui-polish-v06), `Shader` (style-iso). Ba worktree sau đã gộp xong, có thể dùng lại cho việc mới (Library đã import).
 - Blender: nguồn farm vẽ tay `D:\TrungNN\Blender\cozy-farm\style-iso\` (68 model, 4 atlas, `manifest.json`, `README.md`); đồ theo cấp `D:\TrungNN\Blender\cozy-tools\`; thú `D:\TrungNN\Blender\cozy-pets\`.
-- Halloween Smash trên máy này là `D:\TrungNN0y4l sMa2h` (nguồn tham chiếu popup, tutorial).
+- Halloween Smash trên máy này là `D:\TrungNN
+0y4l sMa2h` (nguồn tham chiếu popup, tutorial).
 - Luật chạy kiểm: mọi lượt dùng `--salon-qa-dir`; bài `--mvp-loop` (một giờ, mở cửa sổ game trên máy chủ dự án) chỉ chạy một lần trên bản ghép.
 
 ## Quy tắc git chủ dự án dặn ngày 05/12/2026
