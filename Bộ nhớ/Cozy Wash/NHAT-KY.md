@@ -365,3 +365,18 @@ Bài học của buổi này:
 - Kinh tế 20 thú lệch biên sớm (Tiệm cấp 4 ngày 4, đủ đồ nghề ngày 11; 14 ngày thu 54.948 xu). Chưa đổi giá.
 - Nhắc chủ dự án ngày 10/12: trần tam giác ở farm (anh chưa hiểu khái niệm, cần giải thích bằng lời thường).
 - Worktree sau buổi này: `Build` (oink-v0.3), `FX` (hardmud-v07), `Popup` (pets20-v07), `Arrival` (tweezers-v07), `Shader` (nowipe-v07); bốn nhánh sau đã ghép, dùng lại được.
+
+### 09/12/2026 (đêm, phiên `claude2`) · Chủ dự án xem v07g, năm điểm mới (MĐ-289…300)
+
+- Lời chủ dự án lúc 21:40 (nguyên văn ở cuối `Docs/MVP-v0.7/Chi-dao-09-12-2026.md`): vòi xấu và không thẳng hàng với tia; làm lại toàn bộ đồ nghề và các cấp theo style 3D iso, shader chất liệu, mỗi đồ màu riêng, nâng cấp phải thấy rõ, viền trắng khi cầm; kìm kẹp và rung; dầu gội nắp bật, lắc, chảy gel; bọt biển đổi thành bông tắm; khăn mềm ba dáng; thú ở farm đeo đồ; màn nhận thú góc chính diện; màn hoá đơn kết ca có dấu đỏ, nút nhận tiền và ads ×2.
+- Năm Builder song song, cả năm đã ghép vào `oink-v0.3` (**`f08cc11`, chưa push**), FlowChecks PASS (20 level, 117 bước):
+  - `tools2-hose`: shader `Salon/ToolMaterial` (slot `mat_*`, ghi chú `Docs/MVP-v0.7/ToolMaterials.md`), viền `SalonHeldOutline`, vòi v2 đầu sen tròn, tia thẳng, vòi nghỉ giữa vòng nét đứt, splash cùng màu dòng nước. Vòi 5,5–10 nghìn tam giác (chưa đo máy yếu).
+  - `tools2-a`: kìm v2 (kẹp, rung, giật), dầu gội nắp bật có gel chảy, bông tắm "Bath Pouf" (mã `sponge` giữ). Sửa lỗi cũ `GroomingDebris.cs` (tạo `MaterialPropertyBlock` lúc khai báo làm `SalonBuild` ném lỗi, có thể lưu `toolProfiles` rỗng).
+  - `tools2-b`: khăn ba dáng (`SalonTowelShapes.cs`: gấp, rũ, lau), máy sấy rung + gió trắng xanh, lược nghiêng + lấp lánh.
+  - `arrival-front-v07`: camera phối cảnh ngang tầm mắt (cao 1,0 m, FOV 42°), phòng dựng lại; cờ `--arrival-iso` trả góc cũ. Thú ở farm đeo đồ riêng (một mesh, +1 draw call, 242k → 253k tam giác).
+  - `bill-v07`: hoá đơn thay thẻ Result (mã màn vẫn `"Result"`), sprite tạm ở `Resources/SalonUI/Bill/`, danh sách cho artist `Docs/MVP-v0.7/Bill-art-list.md`. **Nút ×2 giờ nhân đôi tổng hoá đơn** (trước +50 xu cố định; `video.resultMultiplier` trong `Economy.json`): chờ chủ dự án xác nhận.
+- Mỗi đồ 10 cấp chia 4 đời (1–3, 4–6, 7–9, 10) theo chất liệu; mỗi cấp thêm một bộ phận. Ảnh từng đồ: `Builds\Tools2-v07\{hose,a,b}\`; hoá đơn `Builds\Bill-v07\bill-sheet.png`; nhận thú và farm `Builds\ArrivalFront-v07\sheet.png`.
+- Bản Windows: `Builds\Windows-v07i` (đủ năm việc). Utroll đã xem tờ ảnh của từng Builder (chụp từ bản build của nhánh). Chưa chơi tay, chưa build APK.
+- Điểm yếu đã thấy: khăn rũ còn hơi góc cạnh và khi lau thì trong mờ; bông lưới hơi phẳng; kìm nhỏ trong icon; giọt gel nhỏ; thú cỡ S lẫn vào nền ở màn nhận thú; lời chào dài bị cắt dòng (lỗi có từ v07g); đồ ở farm rất nhỏ (5–15 px).
+- Worktree thêm: `Cozy Wash - Bill` (bill-v07).
+- Bài học: (1) chia việc đồ nghề cho ba Builder được nhờ "hợp đồng" nêu trước trong brief (ai giữ shader, tên slot vật liệu, mỗi người thư mục script riêng) và ghép nhánh hạ tầng trước rồi nhắn hai nhánh kia gộp lại; (2) dòng attribution: Builder chạy model opus ghi tên model của nó, không ép theo dòng của phiên chính.
