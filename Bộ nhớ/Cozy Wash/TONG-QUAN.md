@@ -69,7 +69,13 @@ Cozy Pet Wash. Chủ mang thú đến gửi ở trại. Người chơi nghe yêu
 - Utroll tự quyết khi chủ dự án bảo không cần chờ duyệt (liệt kê ở phần G): gợi ý chỗ sót MĐ-150, giá cho 9 thú nhân 0,85 (MĐ-152, Designer chưa soát), ảnh đại diện 3D tạm cho 5 loài, vài lựa chọn ở farm và UI.
 - Còn chờ chủ dự án: phương án tăng trưởng (câu 3), banner "200 dps" (câu 6), trần video (câu 10), nút thông tin (câu 16), duyệt các mục Utroll tự quyết. Cần Codex vẽ thêm 5 avatar và vài nền màu (mục 8 của `UI-Art-Brief/README-CODEX.md`).
 
-## Việc đang làm: MVP v0.6 (bản ghép 08/12/2026, chờ chủ dự án chơi thử)
+## Việc đang làm: v0.7 (APK 0.7.0 ngày 08/12, sáu điểm chỉnh ngày 09/12)
+
+- Bản v0.7.0: nhánh `oink-v0.3`, APK build từ commit `2919dd9` (`Builds/Android/CozyPetWash-v0.7.0-2026-12-08.apk`, không nằm trong git). Có: splash, 15 thú theo thứ tự level của chủ dự án (corgi, mèo, cáo, chinchilla, sóc, chuột lang, capybara, gấu mèo, lợn VIP, wombat, gà, dê, cừu, lừa, tê giác), không còn bước vòng cổ, icon thú dựng từ model, thú nghỉ ở farm, farm 12 thú, lắc đầu/máy sấy/gió mới, bọt toon, 20 món đồ, save schema 8.
+- Đang làm (09/12, chưa kiểm): MĐ-262…267 ở `Docs/MVP-v0.7/Chi-dao-09-12-2026.md`, bốn nhánh `hose-v06`, `farmcam-v07`, `arrival-style-v06`, `diyfit-v07`. Chi tiết và những thứ không nằm trong git: mục 09/12 của `NHAT-KY.md`.
+- Luật làm việc chủ dự án dặn: kiểm gọn để tiết kiệm quota; APK chỉ build khi anh bảo; lộ trình thêm thú tới 100 con, farm tối đa 12.
+
+## MVP v0.6 (bản ghép 08/12/2026, đã thành nền của v0.7)
 
 - **Cập nhật chiều 08/12 (sau buổi chơi thử):** bản mới nhất là `Cozy Wash - Build\Builds\Windows-v06e\Choi-MVP.cmd`, nhánh `oink-v0.3` commit `1d4b060`, chưa push. Thêm so với bản sáng: camera farm kéo hai chiều (MĐ-223), ngưỡng 92% cho bước không dùng vòi (MĐ-224), tia nước thẳng luôn bật (MĐ-225, bỏ luật tắt nước MĐ-220), zoom đều mọi góc (MĐ-226), màn trang trí bỏ dòng mô tả và căn chữ, 20 món đồ dùng chung model với tủ đồ 4 tab (MĐ-227…239, `GDD-DIY-v0.6-DRAFT.md`, save schema 6). Chưa ghép: `arrival-style-v06` (demo cảnh khách dắt thú theo style farm, worktree `Cozy Wash - Arrival`), chờ chủ dự án chọn khung rộng hay cận. Chờ quyết thêm: giá đồ trang trí (mốc đủ đồ nghề lùi 1 ngày), kính và vòng cổ còn khớp xấu. Chủ dự án dặn giảm số lần test để tiết kiệm quota.
 
