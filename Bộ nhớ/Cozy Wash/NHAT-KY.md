@@ -348,3 +348,14 @@ Bài học của buổi này:
 - Gợi ý hình cụ thể của Quản lý có thể sai hướng (vành nước "hình vương miện" thành bông tuyết): khi chủ dự án đã có bản cũ ưng ý thì lấy lại từ git thay vì mô tả lại.
 - Tờ ảnh ghép của agent có thể nhạt màu hoặc ghép lỗi: kết luận về màu phải dựa trên ảnh chụp thẳng từ bản build.
 - Trước khi sửa cân bằng (kích thước vòi, cỡ thú), chủ dự án muốn Designer đưa phương án có số rồi anh chọn; dùng câu hỏi nhiều lựa chọn để lấy quyết định nhanh.
+
+### 09/12/2026 (tối, phiên `claude2`) · Làm tiếp các việc dở, chủ dự án trả lời sáu việc chờ quyết
+
+- Chủ dự án trả lời lúc 18:45 (nguyên văn và MĐ-285…288 ở cuối `Docs/MVP-v0.7/Chi-dao-09-12-2026.md`): Utroll tự chốt màu vòi theo theme các đồ khác; **bỏ bước lau mặt và lau chân**; giá đồ trang trí giữ nguyên (người chơi chỉ mua 1–2 món mỗi thú; sắp tới thú ở farm phải tắm lại, chưa đặc tả); **thú mới luôn xuống cuối danh sách level**; trần tam giác farm nhắc lại ngày 10/12; FX Library "dùng được thì dùng".
+- FX Library: thư mục có tệp đánh dấu `unityassetcollection.com` (trang phát lại gói Asset Store). Utroll không chép tệp từ đó, đã báo chủ dự án lý do; FX vẫn dựng mới, lấy gói làm tham chiếu hình. Chờ chủ dự án báo nếu công ty có giấy phép.
+- Đã ghép vào `oink-v0.3` (chưa push), FlowChecks trên bản ghép PASS (15 level, **83 bước**):
+  - `nowipe-v07` (`4683159`): rút `wipe_face`/`clean_paws` khỏi 15 ca, sửa lời khách VI/EN, catalog có hai việc này bị từ chối, save cũ đứng ở bước cuối cũ không còn bị coi là hỏng (`SalonFlowSave.FitSteps`). Ca trung bình theo mô phỏng 333 → 301 s.
+  - `tweezers-v07` (`e5a7f3b`): kìm gắp là đồ thứ 7, `HoldRing` dùng chung (`Docs/MVP-v0.7/HoldRing.md`), đồ dính ba cấp 0,4/0,9/1,6 s; giá nâng cấp kìm tổng 2.325 xu.
+  - `hose-v06` (`3ce838d`): vòi súng tưới vườn tô theo bậc màu đồ nghề (MĐ-285), ống dây mềm, tia áp lực, splash, vòi nhỏ lại (MĐ-277: đĩa rửa 26 u → 36 u), `SalonFlow.HoseForce` 1,0→2,0. Thu nhỏ áp dụng cả bước xả bọt (21 → 32 s ở level 1); chờ chủ dự án nói nếu chỉ muốn thu nhỏ ở bước rửa bùn.
+- Bản Windows `Builds\Windows-v07g` build từ `3ce838d`. Utroll chạy `--oink-tweezers-audit --level 4` trên bản này: PASS, ảnh cho thấy ca chinchilla còn 4 bước, kìm và icon vòi mới trên thanh đồ. Chưa chơi tay, chưa build APK.
+- Bài học: (1) gộp nhánh bị xung đột cả tệp do CRLF/LF: gộp lại với `-Xignore-cr-at-eol`, giải tay phần còn lại và giữ kiểu xuống dòng của HEAD; (2) Builder hay kết thúc lượt khi còn tác vụ nền: báo cáo vẫn tới qua hand-back, Quản lý cứ ghép các nhánh đã xong trước, không chờ cả đợt.
