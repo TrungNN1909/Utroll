@@ -318,3 +318,33 @@ Bài học cho Utroll:
 - Tối 09/12, thêm theo lời chủ dự án (MĐ-268…270, cùng tệp `Docs/MVP-v0.7/Chi-dao-09-12-2026.md`): diễn hoạt khói + búa khi nâng Tiệm, mở khu, mua decor (`FarmWorldBuildFx.cs`); pháo hoa và confetti ở màn kết quả; FX theo từng việc ở màn tắm (`WashFx.cs`, một lưới, một vật liệu). Đã ghép vào `oink-v0.3` và **đã push**; bản Windows `Builds\Windows-v07f`. Chưa build APK cho các phần sau v0.7.0.
 - Project `D:\TrungNN\FX Library` (chủ dự án gợi ý lấy FX) dùng URP và có tệp đánh dấu của một trang chia sẻ lại gói Asset Store: Utroll không chép tệp nào từ đó, FX dựng mới trong game; chờ chủ dự án xác nhận giấy phép từng gói nếu muốn dùng thẳng.
 - Còn yếu: cục bùn khi rửa gần như không hiện (nghi ngưỡng `ContactMud`), vệt lau, lông tơ khi sấy, sợi lông khi chải, vòng bụp khi nhặt lá còn mờ; `FarmAuditIso` khối nâng Tiệm cần sửa theo diễn hoạt mới.
+
+### 09/12/2026 (chiều tới đêm) · v0.7 sau APK: chỉnh lớn theo buổi chơi của chủ dự án, tạm dừng để chuyển sang tài khoản thứ hai
+
+**Trạng thái khi tạm dừng** (chủ dự án bảo cập nhật bộ nhớ, dừng mọi task, sẽ tiếp tục bằng `claude2` trên cùng máy). Nhánh chính `oink-v0.3` ở commit `5f8af15`, **đã push**; không còn Builder hay tiến trình kiểm nào của Utroll chạy. Lời chủ dự án nguyên văn và mọi quyết định MĐ-262…284 nằm ở `Cozy Wash - Build\Docs\MVP-v0.7\Chi-dao-09-12-2026.md`.
+
+Đã vào `oink-v0.3` trong ngày 09/12 (mỗi phần mới được kiểm lấy mẫu trên nhánh riêng; **chưa có bản build Windows hay APK nào từ commit hiện tại**, bản Windows gần nhất là `Builds\Windows-v07f`, trước các mục có dấu *):
+- Sáu điểm sau APK: vòi xoá sạch bùn/bọt (MĐ-262), camera farm vùng chữ nhật + zoom hai ngón + zoom khi mở thẻ thú (MĐ-263/264), màn nhận thú phòng iso và 15 chủ thú dựng lại (MĐ-265), app Fit Tool + `FitOverrides.json` (MĐ-266), đồ mua riêng từng thú, save schema 9 (MĐ-267).
+- Diễn hoạt khói + búa ở farm (MĐ-268), pháo hoa và FX màn tắm (MĐ-269/270).
+- * 32 món đồ trang trí dựng lại, shader `Salon/DiyToon`, tủ đồ cuộn ngang (MĐ-271…273); app Fit Tool mới ở `Builds\Fit-Tool-v2` (đã chép tệp vị trí chủ dự án chỉnh lúc 14:47, 18 bản ghi; **chưa nạp vào game**).
+- * Hạng cỡ thú S/M/L/XL, camera trượt trên lừa và tê giác (MĐ-279).
+- * Hạt nước bám trên thú bóng kiểu matcap, bớt đều (MĐ-281). * Lớp xà bông: gel và bọt bóng ướt hơn (MĐ-282).
+
+Việc dở, mỗi việc một nhánh đã push, worktree còn nguyên trên máy:
+- `hose-v06` (worktree `Cozy Wash - FX`, commit `cb9bb19`, hơn nhánh chính 7 commit, **chưa ghép**): đầu vòi kiểu súng tưới vườn 10 cấp tô style iso (có ba phương án màu chờ chủ dự án chọn), ống dây mềm chuỗi đốt, dòng nước là tia áp lực trắng xanh nhạt (chủ dự án đã nói "đường nước oke", đã bỏ hai tia phụ), gió máy sấy mạnh hơn, splash vỡ kiểu cũ đưa lại theo style mới (mốc 7). Còn lại: mốc 8 (water audit nhanh, switch audit, g6 level 1) đang chạy thì bị dừng; Utroll chưa xem `Builds\Hose5-v07\water-sheet.png`, `nozzle-levels.png`, `nozzle-color-options.png`; chưa gửi chủ dự án. Tiến độ: `Builds\Hose5-v07\TIEN-DO.txt`.
+- `pets20-v07` (worktree `Cozy Wash - Popup`, commit `c8975cb`): 5 thú mới level 16–20 (mèo Anh lông ngắn Sesame, mèo Ba Tư Pumpkin, Labrador Butter, Golden Honey, Husky Pepper), theo skill `add-new-pet`. Xong tới nhập Unity, mặt nạ bẩn, bảng mã và ca; đang chạy g6 level 16–20 thì bị dừng (level 16 xong, 420 s, trả 500). Còn: kinh tế 20 thú, bảng khớp đồ, icon, người ở màn nhận thú, kiểm, tờ ảnh. Tiến độ: `Builds\Pets20-v07\TIEN-DO.txt`.
+- `tweezers-v07` (worktree `Cozy Wash - Arrival`, commit WIP `8e4ee18`): kìm gắp là đồ nghề thứ 7, vòng đầy dần `HoldRing`, đồ dính ba cấp (MĐ-283). Model kìm 10 cấp, icon, 6 món đồ dính đã có; mã game làm dở (còn: lung lay món trong `UpdateDebrisPose`, các chỗ reset, audit, build, kiểm). Builder này từng ghi nhầm vào worktree Build rồi đã tự chuyển về; worktree Build hiện sạch.
+- Chưa bắt đầu, chờ `hose-v06` ghép xong vì sửa cùng tệp: vòi nhỏ lại (MĐ-277: bán kính đĩa rửa cấp 1 khoảng 26 u, cấp 10 khoảng 36 u, lực 1,0→2,0), mảng bùn cứng từ level 4 có vòng đầy dần (MĐ-278, MĐ-284), rồi đo thời gian ca theo mục tiêu MĐ-280 (level 1: 2,5–3 phút; level 15: 4,5–5 phút; số đo sau hạng cỡ: mèo 161 s, lợn 291 s, tê giác 355 s).
+
+Chờ chủ dự án quyết: phương án màu đầu vòi; bước lau mặt/chân bôi lại bùn sau khi vòi rửa sạch (anh chọn giữ nguyên các bước, việc bôi lại vẫn còn); giá đồ trang trí khi mua riêng từng thú (mua hết 38.415 xu, kinh tế lệch mạnh); 5 thú mới để ở level 16–20 hay đưa lên đầu; farm vượt trần tam giác; áo choàng và vài món cần chỉnh vị trí bằng Fit Tool; 5 FX màn tắm còn mờ; có dùng thẳng gói trong `D:\TrungNN\FX Library` không (Utroll không chép vì URP và chưa rõ giấy phép).
+
+Gói đã giao: `Builds\Man-hinh-v07-2026-12-09.zip` (582 ảnh màn hình bản v07f cho artist; màn trang trí và vòi trong đó là bản cũ), `Builds\Codex-pet-icons-out-2026-12-08.zip`.
+
+Tài khoản thứ hai: lệnh `claude2` (`C:\Users\TrungNN\.local\bin\claude2.cmd`, cấu hình ở `C:\Users\TrungNN\.claude-tk2`, chủ dự án đã đăng nhập). Chạy từ `D:\TrungNN\Cozy Wash`.
+
+Bài học của buổi này:
+- Sub-agent hay bị buộc trả báo cáo giữa chừng và hay ngồi chờ tác vụ nền: bắt commit từng mốc, ghi `TIEN-DO.txt`, và Quản lý tự chạy nốt các bước cơ học (gộp, nhập, build, chụp) bằng một script nền thay vì gọi lại agent đã dùng nhiều ngữ cảnh.
+- Hai lần sub-agent ghi nhầm worktree: brief phải bắt dùng đường dẫn tuyệt đối và kiểm `git -C <worktree> status` trước mỗi lần build, commit; Quản lý kiểm `git status` của worktree chính trước khi ghép.
+- Gợi ý hình cụ thể của Quản lý có thể sai hướng (vành nước "hình vương miện" thành bông tuyết): khi chủ dự án đã có bản cũ ưng ý thì lấy lại từ git thay vì mô tả lại.
+- Tờ ảnh ghép của agent có thể nhạt màu hoặc ghép lỗi: kết luận về màu phải dựa trên ảnh chụp thẳng từ bản build.
+- Trước khi sửa cân bằng (kích thước vòi, cỡ thú), chủ dự án muốn Designer đưa phương án có số rồi anh chọn; dùng câu hỏi nhiều lựa chọn để lấy quyết định nhanh.

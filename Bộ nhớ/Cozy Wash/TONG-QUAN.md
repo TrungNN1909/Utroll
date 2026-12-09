@@ -71,6 +71,8 @@ Cozy Pet Wash. Chủ mang thú đến gửi ở trại. Người chơi nghe yêu
 
 ## Việc đang làm: v0.7 (APK 0.7.0 ngày 08/12, sáu điểm chỉnh ngày 09/12)
 
+- **Trạng thái mới nhất (đêm 09/12, tạm dừng để chuyển sang `claude2`):** nhánh chính `oink-v0.3` ở `5f8af15`, đã push; chưa có bản build từ commit này. Ba nhánh dở đã push: `hose-v06` (vòi mới, dòng nước, gió, splash: chờ xem ảnh và ghép), `pets20-v07` (5 thú mới level 16–20: dở từ bước kinh tế), `tweezers-v07` (kìm gắp, vòng đầy dần: mã dở). Chưa bắt đầu: vòi nhỏ lại và mảng bùn cứng (MĐ-277, 278, 284). Chi tiết từng việc, việc chờ chủ dự án quyết và bài học: mục "09/12/2026 (chiều tới đêm)" ở cuối `NHAT-KY.md`. Quyết định MĐ-262…284: `Docs/MVP-v0.7/Chi-dao-09-12-2026.md` trong project.
+
 - Bản v0.7.0: nhánh `oink-v0.3`, APK build từ commit `2919dd9` (`Builds/Android/CozyPetWash-v0.7.0-2026-12-08.apk`, không nằm trong git). Có: splash, 15 thú theo thứ tự level của chủ dự án (corgi, mèo, cáo, chinchilla, sóc, chuột lang, capybara, gấu mèo, lợn VIP, wombat, gà, dê, cừu, lừa, tê giác), không còn bước vòng cổ, icon thú dựng từ model, thú nghỉ ở farm, farm 12 thú, lắc đầu/máy sấy/gió mới, bọt toon, 20 món đồ, save schema 8.
 - Đang làm (09/12, chưa kiểm): MĐ-262…267 ở `Docs/MVP-v0.7/Chi-dao-09-12-2026.md`, bốn nhánh `hose-v06`, `farmcam-v07`, `arrival-style-v06`, `diyfit-v07`. Chi tiết và những thứ không nằm trong git: mục 09/12 của `NHAT-KY.md`.
 - Luật làm việc chủ dự án dặn: kiểm gọn để tiết kiệm quota; APK chỉ build khi anh bảo; lộ trình thêm thú tới 100 con, farm tối đa 12.
