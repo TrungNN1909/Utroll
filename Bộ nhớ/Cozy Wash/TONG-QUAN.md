@@ -4,7 +4,9 @@ Cập nhật: 11/12/2026. `master` ở commit `519cd06`; việc đang làm nằm
 
 Nguồn sự thật là tài liệu trong repo. File này chỉ tóm tắt và chỉ đường. Khi lệch, tin repo.
 
-Bản chơi thử hiện tại là **v0.8c** (Windows, 11/12/2026): `Cozy Wash - Build/Builds/Windows-v08c`, nhánh `oink-v0.3` commit `4aec291`, chưa push (hơn remote 44 commit); gồm v0.8 + 8 điểm UI (MĐ-320…328) + 6 điểm tinh chỉnh sau chơi thử (MĐ-329…334: siết mask cuộn vào mặt kem phẳng cả Shop/Upgrade/Deco, đẩy icon tool + nâng icon xu, nút Back/Setting màn nhận ca căn giữa style artist, sprite xanh `frame_farm_pet_selected` cho nút chọn ở Deco, bỏ đổ bóng toàn bộ chữ có outline, nút hoá đơn `x2 Reward` giống dáng `Collect` màu xanh lá với icon ads 4:3, đổi 18 khách sang tên tiếng Anh tự nhiên). APK mới nhất vẫn là v07d (0.7.0, mã 15).
+Bản chơi thử mới nhất là **v0.8e** (Windows, tối 10/12/2026): `Cozy Wash - Build/Builds/Windows-v08e`, nhánh `oink-v0.3` commit `eea88fd`, chưa push (hơn remote 55 commit). Gồm v0.8c + tab Shop và Upgrade dựng lại theo demo mới của artist (MĐ-335) + 10 thú mới ở level 19–28 (MĐ-336: cavy, boston, dachshund, hollandlop, pug, ragdoll, samoyed, blacksheep, shiba, siamese). Game hiện có **28 thú, 28 level, 170 bước**; FlowChecks PASS trên bản ghép. Bản v08e chưa chạy bài kiểm nào và chưa chơi tay. Fit Tool mới: `Builds/Fit-Tool-v4` (28 thú). Còn thiếu: tranh chân dung artist cho 10 thú mới và 10 chủ mới (đang dùng ảnh tạm); kính lệch trước mặt ở 10 thú mới, chờ chủ dự án chỉnh trong Fit Tool v4.
+
+Bản trước đó là **v0.8c** (Windows, 11/12/2026): `Cozy Wash - Build/Builds/Windows-v08c`, nhánh `oink-v0.3` commit `4aec291`, chưa push (hơn remote 44 commit); gồm v0.8 + 8 điểm UI (MĐ-320…328) + 6 điểm tinh chỉnh sau chơi thử (MĐ-329…334: siết mask cuộn vào mặt kem phẳng cả Shop/Upgrade/Deco, đẩy icon tool + nâng icon xu, nút Back/Setting màn nhận ca căn giữa style artist, sprite xanh `frame_farm_pet_selected` cho nút chọn ở Deco, bỏ đổ bóng toàn bộ chữ có outline, nút hoá đơn `x2 Reward` giống dáng `Collect` màu xanh lá với icon ads 4:3, đổi 18 khách sang tên tiếng Anh tự nhiên). APK mới nhất vẫn là v07d (0.7.0, mã 15).
 
 ## Định vị
 
