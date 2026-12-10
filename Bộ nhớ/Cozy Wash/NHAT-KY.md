@@ -352,7 +352,7 @@ Bài học của buổi này:
 ### 09/12/2026 (tối, phiên `claude2`) · Làm tiếp các việc dở, chủ dự án trả lời sáu việc chờ quyết
 
 - Chủ dự án trả lời lúc 18:45 (nguyên văn và MĐ-285…288 ở cuối `Docs/MVP-v0.7/Chi-dao-09-12-2026.md`): Utroll tự chốt màu vòi theo theme các đồ khác; **bỏ bước lau mặt và lau chân**; giá đồ trang trí giữ nguyên (người chơi chỉ mua 1–2 món mỗi thú; sắp tới thú ở farm phải tắm lại, chưa đặc tả); **thú mới luôn xuống cuối danh sách level**; trần tam giác farm nhắc lại ngày 10/12; FX Library "dùng được thì dùng".
-- FX Library: thư mục có tệp đánh dấu `unityassetcollection.com` (trang phát lại gói Asset Store). Utroll không chép tệp từ đó, đã báo chủ dự án lý do; FX vẫn dựng mới, lấy gói làm tham chiếu hình. Chờ chủ dự án báo nếu công ty có giấy phép.
+- FX Library: các gói trong đó chưa rõ giấy phép (chi tiết trong tệp chỉ đạo của project). Utroll không chép tệp từ đó, đã báo chủ dự án lý do; FX vẫn dựng mới, lấy gói làm tham chiếu hình. Chờ chủ dự án báo nếu công ty có giấy phép.
 - Đã ghép vào `oink-v0.3` (chưa push), FlowChecks trên bản ghép PASS (15 level, **83 bước**):
   - `nowipe-v07` (`4683159`): rút `wipe_face`/`clean_paws` khỏi 15 ca, sửa lời khách VI/EN, catalog có hai việc này bị từ chối, save cũ đứng ở bước cuối cũ không còn bị coi là hỏng (`SalonFlowSave.FitSteps`). Ca trung bình theo mô phỏng 333 → 301 s.
   - `tweezers-v07` (`e5a7f3b`): kìm gắp là đồ thứ 7, `HoldRing` dùng chung (`Docs/MVP-v0.7/HoldRing.md`), đồ dính ba cấp 0,4/0,9/1,6 s; giá nâng cấp kìm tổng 2.325 xu.
