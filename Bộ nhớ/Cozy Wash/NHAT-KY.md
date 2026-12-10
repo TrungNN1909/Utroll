@@ -380,3 +380,17 @@ Bài học của buổi này:
 - Điểm yếu đã thấy: khăn rũ còn hơi góc cạnh và khi lau thì trong mờ; bông lưới hơi phẳng; kìm nhỏ trong icon; giọt gel nhỏ; thú cỡ S lẫn vào nền ở màn nhận thú; lời chào dài bị cắt dòng (lỗi có từ v07g); đồ ở farm rất nhỏ (5–15 px).
 - Worktree thêm: `Cozy Wash - Bill` (bill-v07).
 - Bài học: (1) chia việc đồ nghề cho ba Builder được nhờ "hợp đồng" nêu trước trong brief (ai giữ shader, tên slot vật liệu, mỗi người thư mục script riêng) và ghép nhánh hạ tầng trước rồi nhắn hai nhánh kia gộp lại; (2) dòng attribution: Builder chạy model opus ghi tên model của nó, không ép theo dòng của phiên chính.
+
+### 10/12/2026 (sáng, phiên `claude2`) · MĐ-301…307, bản v07j
+
+- Lời chủ dự án và quyết định: `Docs/MVP-v0.7/Chi-dao-10-12-2026.md` trong project. Anh duyệt màn hoá đơn, xác nhận ×2 là nhân đôi tiền ca; đặt hạn 11:00 cho năm việc; sau đó hai bên sẽ cập nhật nhanh UI (đổi sprite, vị trí UX).
+- Năm Builder song song từ 09:50, cả năm trả bài trước 10:10, đã ghép vào `oink-v0.3` (**`7ba6899`, chưa push**), FlowChecks trên bản ghép PASS:
+  - `layout-v07` (MĐ-303): banner ở Play và Decorate; thú nằm giữa vùng trống thật (sửa trong `ZoomSolve.Solve` và `KeepPetInBand`).
+  - `navlayer-v07` (MĐ-304): `ModalLayer` trong `BeginPopup`; popup lobby phủ kín cả thanh điều hướng (trừ banner), chạm nền = đóng; ba tab nằm dưới thanh. Thẻ thú giữ không nền mờ, chỉ khoá thanh (chờ chủ dự án).
+  - `feel-v07` (MĐ-302, 305): bỏ gel nhỏ giọt ở chai; `HoldRing` có sự kiện `Appeared/Ticked/Completed`, nảy, đập, rung máy 280 → 90 ms; vòng nghỉ nảy khi đặt đồ.
+  - `audio-v07` (MĐ-306): 31 âm tổng hợp bằng `Tools/Audio/make_audio.py` (26 SFX, 4 tiếng thú, `music-lobby` 80 s), `SalonSfx`, hai công tắc Music/Sound (`ledger.music`, schema vẫn 9), danh sách `Docs/MVP-v0.7/Audio-list.md`. Chưa ai nghe bằng tai. Tiếng thú nghe giả, cần âm thật.
+  - `daynight-v07` (MĐ-307): ngày ảo 720 s (ngày 7 phút, hoàng hôn 1, đêm 3, bình minh 1), `_FarmNight`, 10 đèn lồng, zzZ; cờ `--farm-clock`, `--farm-clock-speed`, `--farm-daynight-shots <dir>`. Đêm sáng 71% so với trưa, +3 draw call.
+- Bản Windows `Builds\Windows-v07j` từ `7ba6899`. Utroll chạy trên bản này: `--farm-daynight-shots` (fails=0) và `--oink-tweezers-audit --level 4` (PASS); xem ảnh màn Upgrade và vòng giữ. Chưa chơi tay, chưa build APK.
+- Còn mở: thú ban đêm ngủ dồn đống ở cổng chuồng 1, zzZ chồng nhau; đồ trang trí thú đeo không bị tô đêm; ảnh lobby của `--ui-pack` có farm bị nhoè chồng hình (nghi do chụp lúc camera chạy, chưa xác nhận); banner lobby vẫn ẩn lúc hướng dẫn; chưa có nhạc riêng cho gameplay, chưa có thanh trượt âm lượng; các mục mở từ tối 09/12 (thời gian ca, kinh tế 20 thú, trần tam giác farm chưa giải thích cho chủ dự án, giấy phép FX Library).
+- Âm thanh: phiên này không có model sinh âm; connector ElevenLabs có nhưng chưa đăng nhập. Chủ dự án đăng nhập thì thay âm tổng hợp bằng âm thật.
+- Bài học: với hạn sát giờ, ghi hạn cứng và giờ dừng mở rộng ngay đầu brief, bắt commit phần cốt lõi trước; năm việc nhỏ chia năm Builder xong trong 20 phút.

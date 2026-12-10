@@ -1,6 +1,6 @@
 # Cozy Wash · Tổng quan
 
-Cập nhật: 09/12/2026. `master` ở commit `519cd06`; việc đang làm nằm ở nhánh `oink-v0.3` (bản ghép MVP v0.6 rạng sáng 08/12; xem mục "Việc đang làm: MVP v0.6").
+Cập nhật: 10/12/2026. `master` ở commit `519cd06`; việc đang làm nằm ở nhánh `oink-v0.3` (bản ghép MVP v0.6 rạng sáng 08/12; xem mục "Việc đang làm: MVP v0.6").
 
 Nguồn sự thật là tài liệu trong repo. File này chỉ tóm tắt và chỉ đường. Khi lệch, tin repo.
 
@@ -71,7 +71,7 @@ Cozy Pet Wash. Chủ mang thú đến gửi ở trại. Người chơi nghe yêu
 
 ## Việc đang làm: v0.7 (APK 0.7.0 ngày 08/12, sáu điểm chỉnh ngày 09/12)
 
-- **Trạng thái mới nhất (21:30 ngày 09/12, phiên `claude2`):** nhánh chính `oink-v0.3` ở `6de1b02`, **chưa push**; bản Windows `Builds\Windows-v07g` build từ commit này. Đã vào nhánh chính trong buổi tối: bỏ bước lau mặt/lau chân (MĐ-286), kìm gắp + `HoldRing` (MĐ-283), vòi súng tưới vườn tô theo bậc màu đồ nghề và nhỏ lại (MĐ-274…277, 285), 5 thú mới level 16–20 (MĐ-288), mảng bùn cứng từ level 4 (MĐ-278, 284). Game có 20 level, 117 bước, 7 đồ nghề. Không còn nhánh dở. Chưa chơi tay, chưa build APK. Còn mở: thời gian ca vượt mục tiêu MĐ-280 (số đo ở mục tối 09/12 của `NHAT-KY.md`), kinh tế 20 thú lệch biên, bước dầu gội của gà, trần tam giác farm (nhắc chủ dự án 10/12), giấy phép `FX Library`. Quyết định MĐ-262…288: `Docs/MVP-v0.7/Chi-dao-09-12-2026.md`.
+- **Trạng thái mới nhất (10:15 ngày 10/12, phiên `claude2`):** nhánh chính `oink-v0.3` ở `7ba6899`, **chưa push**; bản Windows `Builds\Windows-v07j`. Game có 20 level, 117 bước, 7 đồ nghề làm lại theo style iso (4 đời × 10 cấp, shader `Salon/ToolMaterial`, viền trắng khi cầm), mảng bùn cứng, màn nhận thú góc chính diện, thú farm đeo đồ, màn hoá đơn kết ca (×2 nhân đôi), banner ở mọi màn chơi, popup phủ kín thanh điều hướng, âm thanh tổng hợp + nhạc lobby, ngày đêm ở farm. Không còn nhánh dở. Chưa chơi tay, chưa build APK. Việc còn mở và bài học: hai mục cuối của `NHAT-KY.md`. Quyết định: `Docs/MVP-v0.7/Chi-dao-09-12-2026.md` (MĐ-262…300) và `Chi-dao-10-12-2026.md` (MĐ-301…307). Hướng tiếp theo chủ dự án nêu: cập nhật nhanh UI (đổi sprite, vị trí UX).
 
 - Bản v0.7.0: nhánh `oink-v0.3`, APK build từ commit `2919dd9` (`Builds/Android/CozyPetWash-v0.7.0-2026-12-08.apk`, không nằm trong git). Có: splash, 15 thú theo thứ tự level của chủ dự án (corgi, mèo, cáo, chinchilla, sóc, chuột lang, capybara, gấu mèo, lợn VIP, wombat, gà, dê, cừu, lừa, tê giác), không còn bước vòng cổ, icon thú dựng từ model, thú nghỉ ở farm, farm 12 thú, lắc đầu/máy sấy/gió mới, bọt toon, 20 món đồ, save schema 8.
 - Đang làm (09/12, chưa kiểm): MĐ-262…267 ở `Docs/MVP-v0.7/Chi-dao-09-12-2026.md`, bốn nhánh `hose-v06`, `farmcam-v07`, `arrival-style-v06`, `diyfit-v07`. Chi tiết và những thứ không nằm trong git: mục 09/12 của `NHAT-KY.md`.
