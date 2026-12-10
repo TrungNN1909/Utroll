@@ -454,3 +454,10 @@ Bài học của buổi này:
   - Còn thiếu: tranh artist cho chân dung 10 thú (hiện 256 px, nửa thân nghiêng, lệch style) và 10 chủ `customer-20..29` (ảnh lật tạm). Chưa kiểm: vị trí đồ đeo trong game của 7/10 thú (3 thú đã đo: 13 FAIL/85, chủ yếu kẹp tai nhỏ ở shiba/siamese); reach, naive, Sway audit; hình 3D Ms. Violet và Ms. Iris trông giống nam; chữ "American Guinea Pig" chạm mép thẻ Pet Book.
   - Kinh tế với 28 level chưa cân lại: nhiều mốc ngoài biên MĐ-134 (người chơi C không mở khu 2 trong 30 ngày).
   - Tệp lạc `D:\pets28-sheet.png` do Builder ghi nhầm, lệnh xoá bị chặn: chờ chủ dự án xoá tay.
+
+### 10/12/2026 (22:00, phiên `claude-tk3`) · Tiếp quản việc Antigravity làm dở: Dress up, Album Before/After, hoá đơn (MĐ-337…339)
+
+- Lưu ý ngày: các mục ghi "11/12/2026" phía trên thực ra làm trong ngày 10/12 (phiên này ghi nhầm ngày); tệp `Docs/MVP-v0.8/Chi-dao-11-12-2026.md` giữ tên cũ.
+- Chủ dự án bảo làm tiếp việc Antigravity đang dở (Antigravity hết hạn mức 21:31, mở lại khoảng 00:07). Việc đó là lời anh nhắn Antigravity kèm hai ảnh demo: màn Dress up mới, thêm bước Album Before/After giữa chụp ảnh và hoá đơn (nút X đổi thành mũi tên xanh), làm lại màn hoá đơn. Nguyên văn và quyết định: cuối tệp chỉ đạo trên, MĐ-337…339 (commit `ffc9445` trên `oink-v0.3`). Ảnh demo: `Builds\UIArt-artist\Demo3\`.
+- Phần dở (12 tệp mã, 5 ảnh, chưa từng biên dịch) nằm chưa commit trong worktree Build: đã cất thành commit WIP `5442d54` trên nhánh `album-v08`; Build về sạch ở `oink-v0.3`. Builder đang làm tiếp ở worktree `Cozy Wash - Shader` (nhánh `album-v08`, bản build `Builds\Album-v08`). Lúc ghi dòng này chưa có kết quả.
+- Cách tìm việc dở của Antigravity: hội thoại ở `C:\Users\TrungNN\.gemini\antigravity\conversations\<id>.db` (SQLite; bảng `steps`, `step_type` 14 là lời người dùng, đọc chuỗi UTF-8 trong `step_payload`), ảnh người dùng gửi ở `brain\<id>\.user_uploaded\`, script nháp ở `brain\<id>\scratch\`. Mở chỉ đọc.
