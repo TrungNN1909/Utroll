@@ -1,10 +1,10 @@
 # Cozy Wash · Tổng quan
 
-Cập nhật: 10/12/2026. `master` ở commit `519cd06`; việc đang làm nằm ở nhánh `oink-v0.3` (bản ghép MVP v0.6 rạng sáng 08/12; xem mục "Việc đang làm: MVP v0.6").
+Cập nhật: 11/12/2026. `master` ở commit `519cd06`; việc đang làm nằm ở nhánh `oink-v0.3` (bản ghép MVP v0.6 rạng sáng 08/12; xem mục "Việc đang làm: MVP v0.6").
 
 Nguồn sự thật là tài liệu trong repo. File này chỉ tóm tắt và chỉ đường. Khi lệch, tin repo.
 
-Bản chơi thử hiện tại là **v07d** trên nhánh `oink-v0.3` (commit `b69bf5c`). Windows ở `Cozy Wash - Build/Builds/Windows-v07d`; Android ở `Cozy Wash - Build/Builds/Android/CozyPetWash-v07d.apk` (0.7.0, mã 15). Xem mục v07d ngày 08/12 trong nhật ký để đối chiếu texture và tutorial.
+Bản chơi thử hiện tại là **v0.8** (Windows, 11/12/2026): `Cozy Wash - Build/Builds/Windows-v08`, nhánh `oink-v0.3` commit `33e0c14`, chưa push; nội dung như v07o. APK mới nhất vẫn là v07d (0.7.0, mã 15).
 
 ## Định vị
 

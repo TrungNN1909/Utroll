@@ -409,3 +409,8 @@ Bài học của buổi này:
 - 10/12 khuya: ghép thêm `celebrate-v07` (MĐ-317: FX ăn mừng mới, đợt lớn bay trước hoá đơn lúc dấu PAID đóng, đỉnh 230 hạt, +1 lần vẽ; màu vòng một bị bạc do không gian màu linear không chuyển màu đỉnh mesh) và `uiart-c` (MĐ-319: 110 ảnh Antigravity vào `SalonUI/Art2/`, ánh xạ khoá cũ → ảnh mới ở `SalonHudArt2.cs`; icon đồ nghề 4 đời, chân dung 18 thú, 32 đồ đeo, icon shop/lobby; gỡ 283 tệp cũ). `oink-v0.3` ở `41be07f`, **chưa push**. Bản Windows `Builds\Windows-v07o`: FlowChecks PASS (18 level, 105 bước), TutorialAudit full PASS 70/0. Chưa chơi tay, chưa build APK.
 - Còn style cũ (liệt kê ở `Docs/MVP-v0.7/UI-art-missing.md`): hình tutorial (bàn tay, bong bóng, Skip), các nhãn nổi trên farm 3D, toast, huy hiệu MAX/BEST VALUE/DEMO, 10 món decor và 2 khu, ba khung avatar, vài hình phụ trong lời nhắc. `decor_bench`, `decor_lamp`, `label_level`, `icon_plus` chưa dùng.
 - Việc tồn: ảnh lobby của `--ui-pack` có nền farm chồng mờ (hai Builder cùng thấy, chưa rõ nguyên nhân); game đôi khi thoát mã 0xC0000005 sau khi bài QA đã xong; màu confetti hơi gắt so với bảng màu pastel.
+
+### 11/12/2026 · Bản Windows v0.8
+
+- Chủ dự án bảo build bản v0.8, chỉ Windows. Nâng số phiên bản lên 0.8.0, mã Android 16 (`SalonBuild.cs` và `ProjectSettings.asset`), commit `33e0c14` trên `oink-v0.3`, **chưa push** (hơn remote 36 commit). Nội dung game giống v07o (`41be07f`).
+- Bản build: `Cozy Wash - Build\Builds\Windows-v08` (mở bằng `Choi-MVP.cmd`). Đã kiểm trên bản này: build log Success, FlowChecks PASS (18 level, 105 bước), `--oink-quit-test lobby` thoát mã 0. Chưa chơi tay, chưa build APK 0.8.0.
