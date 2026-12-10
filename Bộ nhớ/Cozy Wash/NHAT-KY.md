@@ -424,3 +424,17 @@ Bài học của buổi này:
 - Đã ghép sạch không xung đột cả ba nhánh vào `oink-v0.3` (`46c1511`, `5633ba8`, `8fac1c7`, chưa push, hơn remote 43 commit). Worktree `Build`, `FX`, `Shader`, `Bill` đều sạch.
 - Bản chơi mới: `Cozy Wash - Build\Builds\Windows-v08b\Choi-MVP.cmd`. Đã kiểm trên bản ghép: FlowChecks PASS (`306.804` tổ hợp, 18 level, 105 bước), `--oink-quit-test lobby` thoát mã 0, `--celebrate-shots` (`Builds\QA-v08b`) thoát mã 0 và đã xem ảnh xác nhận nút ×2 mới + FX 2D mới chạy chung sạch đẹp.
 - Chưa kiểm: chơi tay bằng chuột toàn bộ 8 điểm trên `Windows-v08b` (đặc biệt cảm giác kéo cuộn đàn hồi thực tế), chưa build APK 0.8.0.
+
+### 11/12/2026 · Tinh chỉnh 6 điểm UI sau v0.8b và đổi tên khách tiếng Anh (MĐ-329…334), bản Windows-v08c
+
+- Chủ dự án chơi thử `Windows-v08b`, gửi 5 ảnh chụp góp ý và yêu cầu đổi tên khách hàng sang tên tiếng Anh tự nhiên. Đã ghi bổ sung vào `Docs/MVP-v0.8/Chi-dao-11-12-2026.md` (MĐ-329…334) trước khi sửa mã.
+- Đã làm và commit vào `oink-v0.3` (`4aec291`, chưa push, hơn remote 44 commit):
+  - **MĐ-329 (siết mask scroll view):** tăng `FrameLipPx` của `frame_pop_up_info` (`54, 62, 54, 92`) và `frame_pop_up_item` (`52, 210, 52, 78`) qua hết phần vát cong của viền; cắt dải thẻ ngang màn trang trí (`SalonHudDecoration.cs`) theo `FrameInner` hai bên trái/phải.
+  - **MĐ-330 (căn icon tool & icon xu):** đẩy ô icon đồ nghề ở thẻ Upgrade từ `+6 u` sang `+14 u`; nâng icon xu lên ngang tâm chữ ở nút Upgrade, thẻ giá trang trí (`CardPrice`), `Btn` và `UButton`.
+  - **MĐ-331 (nút Back/Setting màn nhận ca):** đổi cả hai nút góc trên ở `SalonHudArrival.cs` sang nền vuông kem artist `frame_btn_setting` đúng tỉ lệ, tâm `SquareFaceCentre`, dùng `GearButton` và `BackButton` (tạo mới `Artist/Derived/btn_back_icon.png`).
+  - **MĐ-332 (nút đang chọn ở màn trang trí):** tạo `Artist/Derived/frame_farm_pet_selected.png` dẫn xuất nguyên dáng/viền/bóng/9-slice từ `frame_farm_pet.png` sang màu xanh dịu; áp cho tab đang chọn và thẻ món đang chọn (`decor-selected`).
+  - **MĐ-333 (bỏ đổ bóng text, làm lại nút x2 hoá đơn):** đặt `shadowK = 0` cho toàn bộ style chữ trong `SalonArt.cs` (chỉ giữ outline). Tạo `Bill/bill-btn-ad.png` & `-pressed.png` dẫn xuất từ `btn-primary-pink*.png` (cùng dáng nút `Collect`) màu xanh lá nổi bật, kèm icon ads 4:3 `Bill/bill-icon-ads.png` (không méo); bỏ icon xu và số `+tiền`, đổi chữ thành `x2 Reward`; sửa tỉ lệ `CareVideoTag` ở popup quà (`34×23`).
+  - **MĐ-334 (tên khách hàng tiếng Anh):** đổi cả 18 khách trong `CustomersEN.json`, `SalonFlowLobbyEnglish.cs`, `FlowChecks` và `LevelOrderShots.cs` sang tên tiếng Anh (`Mr. Oliver`, `Mr. Henry`, `Mr. Lucas`, `Ms. Grace`, `Mr. Owen`, `Ms. Clara`...), giữ nguyên `ProfileId` để không hỏng save cũ.
+- Bản chơi mới: `Cozy Wash - Build\Builds\Windows-v08c\Choi-MVP.cmd`.
+- Đã kiểm trên `Windows-v08c`: `FlowChecks` PASS (`306.804` tổ hợp, 18 level, 105 bước); `--ui8-lists` (`Builds\QA-v08c\lists`, `done fails=0`, PASS MĐ-323 cả 3 danh sách); `--arrival-shots`, `--dressup-audit` (mọi nhãn text PASS khoảng lề `>= 6 u`; thẻ thứ 5 ở mép phải bị cắt một phần nên có bề rộng hiển thị `46.8 u`), `--celebrate-shots`. Đã xem trực tiếp 8 ảnh chụp (Shop, Upgrade, Arrival, Deco, Bill, Settings) xác nhận đạt cả 6 điểm.
+- Chưa kiểm: chơi tay bằng chuột toàn bộ màn trên `Windows-v08c`, chưa build APK `0.8.0`.
