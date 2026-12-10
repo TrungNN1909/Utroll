@@ -414,3 +414,13 @@ Bài học của buổi này:
 
 - Chủ dự án bảo build bản v0.8, chỉ Windows. Nâng số phiên bản lên 0.8.0, mã Android 16 (`SalonBuild.cs` và `ProjectSettings.asset`), commit `33e0c14` trên `oink-v0.3`, **chưa push** (hơn remote 36 commit). Nội dung game giống v07o (`41be07f`).
 - Bản build: `Cozy Wash - Build\Builds\Windows-v08` (mở bằng `Choi-MVP.cmd`). Đã kiểm trên bản này: build log Success, FlowChecks PASS (18 level, 105 bước), `--oink-quit-test lobby` thoát mã 0. Chưa chơi tay, chưa build APK 0.8.0.
+
+### 11/12/2026 · Hoàn tất 8 điểm sửa gấp UI (MĐ-320…328), bản Windows-v08b
+
+- Tiếp quản ba nhánh Builder bị ngắt do hết giới hạn 5 giờ ở phiên `claude-tk3` (đặc tả: `Docs/MVP-v0.8/Chi-dao-11-12-2026.md`, commit `7a3235f`):
+  - `ui8-fx` (commit `72a10b4`, worktree `Cozy Wash - FX`): FX ăn mừng 2D phẳng kiểu hình dán ở màn hoá đơn (MĐ-328). Đã xem `Builds\Ui8-fx\sheet.png` và `celebrate-shots.txt`: đỉnh 173/260 hạt (Reduced Motion 19), phẳng 2D màu pastel, không còn xoay lật 3D hay phát sáng cộng màu.
+  - `ui8-care` (commit `f6a7417`, worktree `Cozy Wash - Shader`): nút ×2 hoá đơn dùng bộ nút video của game (MĐ-320), popup nhận ca nằm gọn trong lòng khung kể cả lời dài và `1.2M` xu (MĐ-324), icon gợi ý + thanh nhắc bước vừa khung có lề (MĐ-325), hàng tab màn trang trí gọn trong khung + khôi phục icon tab Back (MĐ-326), bỏ vạch trắng ngưỡng trên thanh bước (MĐ-327). Đã xem ảnh trước/sau ở `Builds\Ui8-care\shots\after\`, chạy FlowChecks PASS (`306.804` tổ hợp, 18 level, 105 bước) và commit.
+  - `ui8-lists` (commit `cca1fb5`, worktree `Cozy Wash - Bill`): icon bánh răng Setting căn giữa, chữ "On" trắng có viền, nút Off xám cùng sprite (MĐ-321); cắt mọi danh sách cuộn (Shop, Upgrade, My Farm, Pet Book) theo lòng khung nền (MĐ-322); cuộn đàn hồi kiểu ScrollRect có lực cản kéo quá mép, bật về mềm và quán tính vuốt (MĐ-323). Đã xem ảnh ở `Builds\Ui8-lists\shots\` và `ui8-lists.txt` (`done fails=0`, PASS MĐ-323 cả 3 danh sách), chạy FlowChecks PASS và commit.
+- Đã ghép sạch không xung đột cả ba nhánh vào `oink-v0.3` (`46c1511`, `5633ba8`, `8fac1c7`, chưa push, hơn remote 43 commit). Worktree `Build`, `FX`, `Shader`, `Bill` đều sạch.
+- Bản chơi mới: `Cozy Wash - Build\Builds\Windows-v08b\Choi-MVP.cmd`. Đã kiểm trên bản ghép: FlowChecks PASS (`306.804` tổ hợp, 18 level, 105 bước), `--oink-quit-test lobby` thoát mã 0, `--celebrate-shots` (`Builds\QA-v08b`) thoát mã 0 và đã xem ảnh xác nhận nút ×2 mới + FX 2D mới chạy chung sạch đẹp.
+- Chưa kiểm: chơi tay bằng chuột toàn bộ 8 điểm trên `Windows-v08b` (đặc biệt cảm giác kéo cuộn đàn hồi thực tế), chưa build APK 0.8.0.

@@ -4,7 +4,7 @@ Cập nhật: 11/12/2026. `master` ở commit `519cd06`; việc đang làm nằm
 
 Nguồn sự thật là tài liệu trong repo. File này chỉ tóm tắt và chỉ đường. Khi lệch, tin repo.
 
-Bản chơi thử hiện tại là **v0.8** (Windows, 11/12/2026): `Cozy Wash - Build/Builds/Windows-v08`, nhánh `oink-v0.3` commit `33e0c14`, chưa push; nội dung như v07o. APK mới nhất vẫn là v07d (0.7.0, mã 15).
+Bản chơi thử hiện tại là **v0.8b** (Windows, 11/12/2026): `Cozy Wash - Build/Builds/Windows-v08b`, nhánh `oink-v0.3` commit `8fac1c7`, chưa push (hơn remote 43 commit); gồm v0.8 cộng 8 điểm sửa gấp UI (MĐ-320…328: nút ×2 hoá đơn, Setting căn giữa + On/Off, vùng cuộn cắt theo lòng khung + cuộn đàn hồi ScrollRect, popup nhận ca, icon gợi ý, tab trang trí + icon Back, bỏ vạch trắng thanh bước, FX ăn mừng 2D phẳng). APK mới nhất vẫn là v07d (0.7.0, mã 15).
 
 ## Định vị
 
