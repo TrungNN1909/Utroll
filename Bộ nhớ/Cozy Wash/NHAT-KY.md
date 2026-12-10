@@ -438,3 +438,11 @@ Bài học của buổi này:
 - Bản chơi mới: `Cozy Wash - Build\Builds\Windows-v08c\Choi-MVP.cmd`.
 - Đã kiểm trên `Windows-v08c`: `FlowChecks` PASS (`306.804` tổ hợp, 18 level, 105 bước); `--ui8-lists` (`Builds\QA-v08c\lists`, `done fails=0`, PASS MĐ-323 cả 3 danh sách); `--arrival-shots`, `--dressup-audit` (mọi nhãn text PASS khoảng lề `>= 6 u`; thẻ thứ 5 ở mép phải bị cắt một phần nên có bề rộng hiển thị `46.8 u`), `--celebrate-shots`. Đã xem trực tiếp 8 ảnh chụp (Shop, Upgrade, Arrival, Deco, Bill, Settings) xác nhận đạt cả 6 điểm.
 - Chưa kiểm: chơi tay bằng chuột toàn bộ màn trên `Windows-v08c`, chưa build APK `0.8.0`.
+
+### 10/12/2026 (18:30, phiên `claude2` sau khi hết giới hạn) · Demo Shop/Upgrade và tiếp quản 10 thú mới
+
+- Phiên này bị giới hạn 5 giờ từ khoảng 15:40 tới 18:10; trong lúc đó phiên khác và Antigravity đã làm v0.8, MĐ-320…334 (hai mục phía trên). Khi quay lại, worktree Build có 136 tệp chưa commit: phần thêm 10 thú mới Antigravity làm dở (hết token).
+- Chủ dự án nhắn qua phiên Builder: sửa tab Shop và Upgrade theo demo mới (`Downloads\Shop-…`, `Downloads\Tool_Upgrade-…`, bản sao ở `Builds\UIArt-artist\Export2\`); Antigravity dở việc ghép pet mới. Ghi thành MĐ-335, MĐ-336 trong `Docs/MVP-v0.8/Chi-dao-11-12-2026.md` (commit `8943c4f`; ban đầu Utroll ghi nhầm số MĐ-320 vào tệp 10/12, đã chuyển).
+- Phần dở của Antigravity cất nguyên trạng thành commit WIP `9f32c33` trên nhánh mới `pets28-v08`; worktree Build về sạch ở `oink-v0.3` `8943c4f`.
+- Đang chạy (chưa có kết quả): Builder `uiart-d` (worktree Bill, MĐ-335) và Builder `pets28-v08` (worktree Popup, MĐ-336: cavy, boston, dachshund, hollandlop, pug, ragdoll, samoyed, blacksheep, shiba, siamese ở level 19–28; Fit Tool mới sẽ ra `Builds\Fit-Tool-v4`).
+- Bài học: vào lại sau một quãng nghỉ phải đọc lại `git log`, `git status` của worktree chính và cuối nhật ký trước khi ghi tài liệu hay ghép nhánh: phiên khác có thể đã đi tiếp (số MĐ, phiên bản, tệp dở).
