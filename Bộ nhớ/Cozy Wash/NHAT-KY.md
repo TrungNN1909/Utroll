@@ -477,3 +477,11 @@ Bài học của buổi này:
 - Bản Windows `Builds\Windows-v08g`. Trên bản này: FlowChecks PASS (28 level, 170 bước); `--album-shots` `done fails=0` (33 ảnh, `Builds\QA-v08g\album`); `--arrival-shots` level 1 `errors=0`. Utroll đã xem ảnh Dress up và màn nhận thú của v08g. TutorialAudit full 70/0 là trên bản của Builder `room3d-v08`, chưa chạy lại trên bản ghép. Chưa chơi tay.
 - Điểm yếu đã thấy: phòng 3D phẳng và nhạt hơn ảnh AI (nắng ấm, quầng sáng chưa có); ở Dress up camera gần nên cửa sổ bị thanh tiêu đề che, bồn cắt mép trái; khi xoay phòng dịch ngang khoảng 15 px; hoạt cảnh đổi tab nhanh; icon kính tim chìm trên tab kem; chữ "Drag to rotate" đè mép bục; popup nhận ca không có chân dung 2D (vốn không có).
 - Việc tồn: lỗi `IndexOutOfRange` ở `SalonFlow.LobbyGuest` (gọi từ `SalonHud.Album`) khi đóng Album của sổ thú trong album-shots, chưa xác định cũ hay mới; `--dressup-audit` chưa viết lại cho bố cục mới.
+
+### 11/12/2026 (09:20, phiên tài khoản đầu) · Bốn sửa sau v08g, màn bill theo demo, APK v08h
+
+- Lời chủ dự án và quyết định MĐ-346…349: cuối `Docs/MVP-v0.8/Chi-dao-11-12-2026.md`. Thú đứng đúng tâm bục ở màn nhận thú (bục lấy tâm vết chân, không lấy tâm hộp bao); bước kẹp thêm 1–2 lá và mọi món to gấp 1,3; popup Paused chỉ còn "Level N"; ảnh Before chụp trong phòng tắm 3D như ảnh After.
+- Màn bill làm lại theo ảnh demo của chủ dự án (tấm giấy răng cưa `Bill/bill-paper.png`, polaroid nghiêng, bảng SERVICE/COINS, CLAIM và CLAIM x2). CLAIM x2 gọi `RewardedAds.Show` (stub, trả thưởng ngay), TOTAL đếm lên gấp đôi, xu bay, tự về lobby. Ảnh tham chiếu: `Builds\Bill-ref\`.
+- Ghép `fix4-v08` vào `oink-v0.3` (`c1957b6`, **chưa push**). FlowChecks PASS (28 level, 170 bước) trên nhánh ghép.
+- APK: `Builds\Android\CozyPetWash-v08h-2026-12-11.apk` (151 MB, 0.8.0, mã 16, khoá debug), build 09:19. Bản dự phòng trước các sửa này: `CozyPetWash-v08g-du-phong-2026-12-11.apk`. Chưa cài thử trên máy thật; chưa build Windows từ commit này.
+- Còn mở: pháo hoa đè tiêu đề bill trong giây đầu; lỗi `IndexOutOfRange` ở `SalonFlow.LobbyGuest` vẫn có trong log album-shots; màn nhận thú chưa chụp thú hạng S và XL; tiền công ca level 12 chưa xác nhận qua g6.
